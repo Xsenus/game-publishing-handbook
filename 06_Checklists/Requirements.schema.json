@@ -1,0 +1,471 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+    "version",
+    "checked",
+    "requirements",
+    "sources",
+    "platforms",
+    "networks",
+    "inventory",
+    "rank",
+    "fields",
+    "status"
+  ],
+  "properties": {
+    "version": {
+      "type": "string"
+    },
+    "checked": {
+      "type": "string"
+    },
+    "requirements": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "platform",
+          "platform_name",
+          "category",
+          "subcategory",
+          "stage",
+          "title",
+          "description",
+          "requirement_type",
+          "mandatory",
+          "priority",
+          "applicability",
+          "implementation",
+          "manual_test",
+          "automated_test",
+          "expected_result",
+          "reason",
+          "failure_consequences",
+          "source_ids",
+          "section",
+          "confidence",
+          "effective_from",
+          "effective_until",
+          "last_verified",
+          "next_review",
+          "sdk_version",
+          "region",
+          "tags",
+          "related_requirements",
+          "revision",
+          "currency_status",
+          "retest",
+          "history"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[A-Z]{2,3}-[0-9]{3}$"
+          },
+          "platform": {
+            "enum": [
+              "ALL",
+              "YG",
+              "RU",
+              "VK",
+              "OK",
+              "VM",
+              "GP",
+              "AS",
+              "WB",
+              "TG",
+              "MX",
+              "CG",
+              "PK"
+            ]
+          },
+          "platform_name": {
+            "type": "string"
+          },
+          "category": {
+            "type": "string"
+          },
+          "subcategory": {
+            "type": "string"
+          },
+          "stage": {
+            "type": "string"
+          },
+          "title": {
+            "type": "string"
+          },
+          "description": {
+            "type": "string"
+          },
+          "requirement_type": {
+            "type": "string"
+          },
+          "mandatory": {
+            "type": "boolean"
+          },
+          "priority": {
+            "enum": [
+              "P0",
+              "P1",
+              "P2",
+              "P3"
+            ]
+          },
+          "applicability": {
+            "type": "object",
+            "required": [
+              "feature"
+            ],
+            "properties": {
+              "feature": {
+                "enum": [
+                  "ads",
+                  "pay",
+                  "sub",
+                  "backend",
+                  "auth",
+                  "multi",
+                  "ugc",
+                  "cloud",
+                  "kids",
+                  "eu",
+                  "ru",
+                  "money",
+                  "-"
+                ]
+              }
+            }
+          },
+          "implementation": {
+            "type": "string"
+          },
+          "manual_test": {
+            "type": "string"
+          },
+          "automated_test": {
+            "type": "string"
+          },
+          "expected_result": {
+            "type": "string"
+          },
+          "reason": {
+            "type": "string"
+          },
+          "failure_consequences": {
+            "type": "string"
+          },
+          "source_ids": {
+            "type": "array",
+            "minItems": 1,
+            "uniqueItems": true,
+            "items": {
+              "enum": [
+                "Y0",
+                "Ym0",
+                "Ya0",
+                "Yp0",
+                "Ys0",
+                "Yr1",
+                "Yl0",
+                "Yl1",
+                "Yf1",
+                "Ba0",
+                "Bc0",
+                "W0",
+                "Bb0",
+                "Be0",
+                "Rb0",
+                "Rd0",
+                "Re1",
+                "Rg0",
+                "Rj1",
+                "Rk0",
+                "Rk1",
+                "Rl0",
+                "Bz0",
+                "Us0",
+                "Rc21",
+                "Zs0",
+                "Uf0",
+                "Vg0",
+                "Vb1",
+                "Vi0",
+                "Kl0",
+                "Bi0",
+                "Ny0",
+                "Om1",
+                "Oa0",
+                "Vd1",
+                "Vd0",
+                "Bj0",
+                "Vp10",
+                "Rs0",
+                "Rs1",
+                "Rm1",
+                "Ry0",
+                "Ri0",
+                "Ri1",
+                "Rt0",
+                "Rz0",
+                "Rq1",
+                "Ky0",
+                "Bg0",
+                "Rp0",
+                "Bf0",
+                "G0",
+                "G1",
+                "Gc0",
+                "Ga0",
+                "Gt0",
+                "Gs0",
+                "Gd0",
+                "Gd1",
+                "Gn0",
+                "Gb0",
+                "Gx0",
+                "Gq0",
+                "Gp0",
+                "Gy0",
+                "Gf0",
+                "Gm0",
+                "Bo0",
+                "Bn0",
+                "Ul0",
+                "Ki0",
+                "Bm0",
+                "Nr0",
+                "A0",
+                "Ae0",
+                "Ab0",
+                "At0",
+                "Ap0",
+                "Ap1",
+                "Ai0",
+                "Ad0",
+                "As0",
+                "Af0",
+                "Zb0",
+                "Zf0",
+                "Zq0",
+                "Um0",
+                "Up0",
+                "Ng0",
+                "No0",
+                "Ni0",
+                "Db0",
+                "Nz0",
+                "Ar0",
+                "T0",
+                "T1",
+                "Zg0",
+                "Tm0",
+                "Dq0",
+                "Zi0",
+                "C0",
+                "Nu0",
+                "Zd0",
+                "Po0",
+                "Ze0",
+                "M0",
+                "L0",
+                "L1",
+                "Lr0",
+                "Ls0",
+                "Lt0",
+                "La0",
+                "La1",
+                "Le0",
+                "Lc0",
+                "Ld0",
+                "Lf0",
+                "Jh0",
+                "Ju0",
+                "Ju1",
+                "Jv0",
+                "Jr1",
+                "Zl0",
+                "Kt0",
+                "Ux0",
+                "Xd0",
+                "Xg0",
+                "Xi0",
+                "Xn0",
+                "Xk0",
+                "Xa0",
+                "Xc0",
+                "Xp0",
+                "Xf0",
+                "Xy0",
+                "Xb0",
+                "Xh0",
+                "Xo0",
+                "Xj0",
+                "Xt0",
+                "Xu0",
+                "Xe0",
+                "Xv0",
+                "Xq0",
+                "Kf0",
+                "Bt0",
+                "Hs0",
+                "Hx0",
+                "Ha0",
+                "Ho0",
+                "Hv0",
+                "Hn0",
+                "Hi0",
+                "Ka0",
+                "Bq0",
+                "Dg0",
+                "Dm0",
+                "Dh0",
+                "Dz0",
+                "Dt0",
+                "Dc0",
+                "Zv0",
+                "Zn0",
+                "Zo0",
+                "Zp0",
+                "Kr0",
+                "Ua0",
+                "Uc0",
+                "Ue0",
+                "Ug0",
+                "Uh0",
+                "Ui0",
+                "Bu0",
+                "Bv0",
+                "Zy0",
+                "Kh0",
+                "Kq0",
+                "Nl0",
+                "Nn0",
+                "Nb0",
+                "By0",
+                "Ic0",
+                "Ik0",
+                "Il0",
+                "Im0",
+                "In0",
+                "Iq0",
+                "Is0",
+                "Iv0",
+                "Ix0",
+                "Iy0",
+                "Iz0",
+                "JF0",
+                "JG0",
+                "JI0",
+                "JJ0",
+                "JK0",
+                "Editor",
+                "Y12",
+                "Gpk",
+                "Amn",
+                "DN",
+                "Y44"
+              ]
+            }
+          },
+          "section": {
+            "type": "string"
+          },
+          "confidence": {
+            "enum": [
+              "A",
+              "B",
+              "C",
+              "D",
+              "E",
+              "F",
+              "G",
+              "H"
+            ]
+          },
+          "effective_from": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "effective_until": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "last_verified": {
+            "type": "string"
+          },
+          "next_review": {
+            "type": "string"
+          },
+          "sdk_version": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "region": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "tags": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "related_requirements": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "revision": {
+            "type": "integer"
+          },
+          "currency_status": {
+            "type": "string"
+          },
+          "retest": {
+            "type": "boolean"
+          },
+          "history": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        }
+      }
+    },
+    "sources": {
+      "type": "object"
+    },
+    "platforms": {
+      "type": "array"
+    },
+    "networks": {
+      "type": "array"
+    },
+    "inventory": {
+      "type": "array"
+    },
+    "rank": {
+      "type": "array"
+    },
+    "fields": {
+      "type": "object"
+    },
+    "status": {
+      "type": "array"
+    }
+  }
+}

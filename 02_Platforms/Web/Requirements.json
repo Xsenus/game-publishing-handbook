@@ -1,0 +1,4668 @@
+{
+  "version": "0.9.0",
+  "platform": "WB",
+  "requirements": [
+    {
+      "id": "ALL-001",
+      "platform": "ALL",
+      "platform_name": "Общие",
+      "category": "План",
+      "subcategory": "Всегда",
+      "stage": "Подача",
+      "title": "Целевые клиенты",
+      "description": "Зафиксировать версии ОС и каналы в профиле релиза. Каждая заявленная среда имеет тест и исполнителя.",
+      "requirement_type": "Критерий проекта",
+      "mandatory": true,
+      "priority": "P0",
+      "applicability": {
+        "feature": "-"
+      },
+      "implementation": "Зафиксировать версии ОС и каналы в профиле релиза",
+      "manual_test": "Сравнить с доступными устройствами и географией карточки",
+      "automated_test": "В CI требовать актуальный документ решения и подпись ответственного. Смысл проверяет человек. Контроль — Каждая заявленная среда имеет тест и исполнителя.",
+      "expected_result": "Каждая заявленная среда имеет тест и исполнителя",
+      "reason": "Предотвратить риск «недоступность выпуска или расчётов».",
+      "failure_consequences": "Недоступность выпуска или расчётов",
+      "source_ids": [
+        "Editor"
+      ],
+      "section": "Инженерный регламент и сценарные оценки. См. 00_Research/Research_Methodology.md",
+      "confidence": "E",
+      "effective_from": null,
+      "effective_until": null,
+      "last_verified": "2026-12-29",
+      "next_review": "2027-01-12",
+      "sdk_version": null,
+      "region": [
+        "по целевому рынку"
+      ],
+      "tags": [
+        "ALL",
+        "План",
+        "Подача",
+        "-"
+      ],
+      "related_requirements": [
+        "ALL-002",
+        "ALL-005"
+      ],
+      "revision": 1,
+      "currency_status": "baseline",
+      "retest": true,
+      "history": [
+        "0.9.0 / 29.12.2026 / Editor"
+      ]
+    },
+    {
+      "id": "ALL-002",
+      "platform": "ALL",
+      "platform_name": "Общие",
+      "category": "План",
+      "subcategory": "Всегда",
+      "stage": "Подача",
+      "title": "Регистрация",
+      "description": "Определить реального владельца и проверить документы в кабинете. Заявка разрешена выбранному владельцу.",
+      "requirement_type": "Уточнить",
+      "mandatory": true,
+      "priority": "P0",
+      "applicability": {
+        "feature": "-"
+      },
+      "implementation": "Определить реального владельца и проверить документы в кабинете",
+      "manual_test": "Сверить страну, тип организации, права на продукт и роли в консоли",
+      "automated_test": "В CI требовать актуальный документ решения и подпись ответственного. Смысл проверяет человек. Контроль — Заявка разрешена выбранному владельцу.",
+      "expected_result": "Заявка разрешена выбранному владельцу",
+      "reason": "Предотвратить риск «недоступность выпуска или расчётов».",
+      "failure_consequences": "Недоступность выпуска или расчётов",
+      "source_ids": [
+        "Editor"
+      ],
+      "section": "Инженерный регламент и сценарные оценки. См. 00_Research/Research_Methodology.md",
+      "confidence": "F",
+      "effective_from": null,
+      "effective_until": null,
+      "last_verified": "2026-12-29",
+      "next_review": "2026-12-30",
+      "sdk_version": null,
+      "region": [
+        "по целевому рынку"
+      ],
+      "tags": [
+        "ALL",
+        "План",
+        "Подача",
+        "-"
+      ],
+      "related_requirements": [
+        "ALL-001",
+        "ALL-005"
+      ],
+      "revision": 1,
+      "currency_status": "verify",
+      "retest": true,
+      "history": [
+        "0.9.0 / 29.12.2026 / Editor"
+      ]
+    },
+    {
+      "id": "ALL-003",
+      "platform": "ALL",
+      "platform_name": "Общие",
+      "category": "План",
+      "subcategory": "Есть монетизация",
+      "stage": "Подача",
+      "title": "Получатель дохода",
+      "description": "Запросить условия для получателя и его банка. Подтверждение приложено к проверке.",
+      "requirement_type": "Уточнить",
+      "mandatory": true,
+      "priority": "P0",
+      "applicability": {
+        "feature": "money"
+      },
+      "implementation": "Запросить условия для получателя и его банка",
+      "manual_test": "Сопоставить контрагента, валюту, порог, срок и доступный платёжный канал",
+      "automated_test": "В CI требовать актуальный документ решения и подпись ответственного. Смысл проверяет человек. Контроль — Подтверждение приложено к проверке.",
+      "expected_result": "Подтверждение приложено к проверке",
+      "reason": "Предотвратить риск «недоступность выпуска или расчётов».",
+      "failure_consequences": "Недоступность выпуска или расчётов",
+      "source_ids": [
+        "Editor"
+      ],
+      "section": "Инженерный регламент и сценарные оценки. См. 00_Research/Research_Methodology.md",
+      "confidence": "F",
+      "effective_from": null,
+      "effective_until": null,
+      "last_verified": "2026-12-29",
+      "next_review": "2026-12-30",
+      "sdk_version": null,
+      "region": [
+        "по целевому рынку"
+      ],
+      "tags": [
+        "ALL",
+        "План",
+        "Подача",
+        "money"
+      ],
+      "related_requirements": [
+        "ALL-004"
+      ],
+      "revision": 1,
+      "currency_status": "verify",
+      "retest": true,
+      "history": [
+        "0.9.0 / 29.12.2026 / Editor"
+      ]
+    },
+    {
+      "id": "ALL-004",
+      "platform": "ALL",
+      "platform_name": "Общие",
+      "category": "План",
+      "subcategory": "Есть монетизация",
+      "stage": "Подача",
+      "title": "Экономика",
+      "description": "Разделить начисления, удержания и поступления. Нет двойного списания комиссии.",
+      "requirement_type": "Критерий проекта",
+      "mandatory": true,
+      "priority": "P1",
+      "applicability": {
+        "feature": "money"
+      },
+      "implementation": "Разделить начисления, удержания и поступления",
+      "manual_test": "Сверить один отчёт с договором и формулой",
+      "automated_test": "В CI требовать актуальный документ решения и подпись ответственного. Смысл проверяет человек. Контроль — Нет двойного списания комиссии.",
+      "expected_result": "Нет двойного списания комиссии",
+      "reason": "Предотвратить риск «недоступность выпуска или расчётов».",
+      "failure_consequences": "Недоступность выпуска или расчётов",
+      "source_ids": [
+        "Editor"
+      ],
+      "section": "Инженерный регламент и сценарные оценки. См. 00_Research/Research_Methodology.md",
+      "confidence": "E",
+      "effective_from": null,
+      "effective_until": null,
+      "last_verified": "2026-12-29",
+      "next_review": "2027-01-12",
+      "sdk_version": null,
+      "region": [
+        "по целевому рынку"
+      ],
+      "tags": [
+        "ALL",
+        "План",
+        "Подача",
+        "money"
+      ],
+      "related_requirements": [
+        "ALL-003"
+      ],
+      "revision": 1,
+      "currency_status": "baseline",
+      "retest": true,
+      "history": [
+        "0.9.0 / 29.12.2026 / Editor"
+      ]
+    },
+    {
+      "id": "ALL-005",
+      "platform": "ALL",
+      "platform_name": "Общие",
+      "category": "План",
+      "subcategory": "Всегда",
+      "stage": "Подача",
+      "title": "Эксклюзивность",
+      "description": "Составить матрицу прав по территории и каналам. Есть право выпуска в каждом заявленном канале.",
+      "requirement_type": "Критерий проекта",
+      "mandatory": true,
+      "priority": "P1",
+      "applicability": {
+        "feature": "-"
+      },
+      "implementation": "Составить матрицу прав по территории и каналам",
+      "manual_test": "Прочитать исключения издателя для web, социальных сетей и магазинов",
+      "automated_test": "В CI требовать актуальный документ решения и подпись ответственного. Смысл проверяет человек. Контроль — Есть право выпуска в каждом заявленном канале.",
+      "expected_result": "Есть право выпуска в каждом заявленном канале",
+      "reason": "Предотвратить риск «недоступность выпуска или расчётов».",
+      "failure_consequences": "Недоступность выпуска или расчётов",
+      "source_ids": [
+        "Editor"
+      ],
+      "section": "Инженерный регламент и сценарные оценки. См. 00_Research/Research_Methodology.md",
+      "confidence": "E",
+      "effective_from": null,
+      "effective_until": null,
+      "last_verified": "2026-12-29",
+      "next_review": "2027-01-12",
+      "sdk_version": null,
+      "region": [
+        "по целевому рынку"
+      ],
+      "tags": [
+        "ALL",
+        "План",
+        "Подача",
+        "-"
+      ],
+      "related_requirements": [
+        "ALL-001",
+        "ALL-002"
+      ],
+      "revision": 1,
+      "currency_status": "baseline",
+      "retest": true,
+      "history": [
+        "0.9.0 / 29.12.2026 / Editor"
+      ]
+    },
+    {
+      "id": "ALL-006",
+      "platform": "ALL",
+      "platform_name": "Общие",
+      "category": "Право",
+      "subcategory": "Всегда",
+      "stage": "Подача",
+      "title": "Права на материалы",
+      "description": "Завести реестр автора, лицензии и срока для каждого файла. Нет материалов без основания на распространение.",
+      "requirement_type": "Критерий проекта",
+      "mandatory": true,
+      "priority": "P0",
+      "applicability": {
+        "feature": "-"
+      },
+      "implementation": "Завести реестр автора, лицензии и срока для каждого файла",
+      "manual_test": "Выбрать музыку, шрифт, графику и проверить все записи реестра",
+      "automated_test": "Сверить перечень SDK и карточку обработки. Правовую оценку оставить специалисту. Контроль — Нет материалов без основания на распространение.",
+      "expected_result": "Нет материалов без основания на распространение",
+      "reason": "Предотвратить риск «нарушение прав либо требований к обработке данных».",
+      "failure_consequences": "Нарушение прав либо требований к обработке данных",
+      "source_ids": [
+        "W0",
+        "Editor"
+      ],
+      "section": "Модерация | Руководство разработчика",
+      "confidence": "E",
+      "effective_from": null,
+      "effective_until": null,
+      "last_verified": "2026-12-29",
+      "next_review": "2027-01-12",
+      "sdk_version": null,
+      "region": [
+        "по целевому рынку"
+      ],
+      "tags": [
+        "ALL",
+        "Право",
+        "Подача",
+        "-"
+      ],
+      "related_requirements": [
+        "ALL-007",
+        "ALL-008"
+      ],
+      "revision": 1,
+      "currency_status": "baseline",
+      "retest": true,
+      "history": [
+        "0.9.0 / 29.12.2026 / W0"
+      ]
+    },
+    {
+      "id": "ALL-007",
+      "platform": "ALL",
+      "platform_name": "Общие",
+      "category": "Право",
+      "subcategory": "Всегда",
+      "stage": "Подача",
+      "title": "Возрастная классификация",
+      "description": "Оценить содержание по применимым правилам РФ и анкетам площадок. Рейтинг отражает весь контент.",
+      "requirement_type": "Уточнить",
+      "mandatory": true,
+      "priority": "P0",
+      "applicability": {
+        "feature": "-"
+      },
+      "implementation": "Оценить содержание по применимым правилам РФ и анкетам площадок",
+      "manual_test": "Сопоставить худшую доступную сцену с ответами",
+      "automated_test": "Сверить перечень SDK и карточку обработки. Правовую оценку оставить специалисту. Контроль — Рейтинг отражает весь контент.",
+      "expected_result": "Рейтинг отражает весь контент",
+      "reason": "Предотвратить риск «нарушение прав либо требований к обработке данных».",
+      "failure_consequences": "Нарушение прав либо требований к обработке данных",
+      "source_ids": [
+        "Le0"
+      ],
+      "section": "Статья 6. Осуществление классификации информационной продукции \\ КонсультантПлюс",
+      "confidence": "F",
+      "effective_from": null,
+      "effective_until": null,
+      "last_verified": "2026-12-29",
+      "next_review": "2026-12-30",
+      "sdk_version": null,
+      "region": [
+        "RU"
+      ],
+      "tags": [
+        "ALL",
+        "Право",
+        "Подача",
+        "-"
+      ],
+      "related_requirements": [
+        "ALL-006",
+        "ALL-008"
+      ],
+      "revision": 1,
+      "currency_status": "verify",
+      "retest": true,
+      "history": [
+        "0.9.0 / 29.12.2026 / Le0"
+      ]
+    },
+    {
+      "id": "ALL-008",
+      "platform": "ALL",
+      "platform_name": "Общие",
+      "category": "Право",
+      "subcategory": "Всегда",
+      "stage": "Подача",
+      "title": "Минимизация данных",
+      "description": "Собрать карту полей, целей и сроков удаления. Каждое поле обосновано.",
+      "requirement_type": "Критерий проекта",
+      "mandatory": true,
+      "priority": "P1",
+      "applicability": {
+        "feature": "-"
+      },
+      "implementation": "Собрать карту полей, целей и сроков удаления",
+      "manual_test": "Проверить трафик чистой установки до и после согласия",
+      "automated_test": "Сверить перечень SDK и карточку обработки. Правовую оценку оставить специалисту. Контроль — Каждое поле обосновано.",
+      "expected_result": "Каждое поле обосновано",
+      "reason": "Предотвратить риск «нарушение прав либо требований к обработке данных».",
+      "failure_consequences": "Нарушение прав либо требований к обработке данных",
+      "source_ids": [
+        "L1",
+        "Editor"
+      ],
+      "section": "Статья 5. Принципы обработки персональных данных \\ КонсультантПлюс",
+      "confidence": "E",
+      "effective_from": null,
+      "effective_until": null,
+      "last_verified": "2026-12-29",
+      "next_review": "2027-01-12",
+      "sdk_version": null,
+      "region": [
+        "по целевому рынку"
+      ],
+      "tags": [
+        "ALL",
+        "Право",
+        "Подача",
+        "-"
+      ],
+      "related_requirements": [
+        "ALL-006",
+        "ALL-007"
+      ],
+      "revision": 1,
+      "currency_status": "baseline",
+      "retest": true,
+      "history": [
+        "0.9.0 / 29.12.2026 / L1"
+      ]
+    },
+    {
+      "id": "ALL-009",
+      "platform": "ALL",
+      "platform_name": "Общие",
+      "category": "Право",
+      "subcategory": "Россия",
+      "stage": "Подача",
+      "title": "Локализация данных РФ",
+      "description": "Установить применимость ч. 5 ст. 18, проверить БД и SDK. Нет недопустимых операций с зарубежными БД при сборе.",
+      "requirement_type": "Уточнить",
+      "mandatory": true,
+      "priority": "P0",
+      "applicability": {
+        "feature": "ru"
+      },
+      "implementation": "Установить применимость ч. 5 ст. 18, проверить БД и SDK",
+      "manual_test": "Проследить маршрут записи данных граждан РФ от клиента до хранилищ",
+      "automated_test": "Сверить перечень SDK и карточку обработки. Правовую оценку оставить специалисту. Контроль — Нет недопустимых операций с зарубежными БД при сборе.",
+      "expected_result": "Нет недопустимых операций с зарубежными БД при сборе",
+      "reason": "Предотвратить риск «нарушение прав либо требований к обработке данных».",
+      "failure_consequences": "Нарушение прав либо требований к обработке данных",
+      "source_ids": [
+        "L0"
+      ],
+      "section": "Статья 18. Обязанности оператора при сборе персональных данных \\ КонсультантПлюс",
+      "confidence": "F",
+      "effective_from": null,
+      "effective_until": null,
+      "last_verified": "2026-12-29",
+      "next_review": "2026-12-30",
+      "sdk_version": null,
+      "region": [
+        "RU"
+      ],
+      "tags": [
+        "ALL",
+        "Право",
+        "Подача",
+        "ru"
+      ],
+      "related_requirements": [
+        "ALL-010",
+        "ALL-011"
+      ],
+      "revision": 1,
+      "currency_status": "verify",
+      "retest": true,
+      "history": [
+        "0.9.0 / 29.12.2026 / L0"
+      ]
+    },
+    {
+      "id": "ALL-010",
+      "platform": "ALL",
+      "platform_name": "Общие",
+      "category": "Право",
+      "subcategory": "Россия",
+      "stage": "Подача",
+      "title": "Уведомление оператора",
+      "description": "Проверить ст. 22 и исключения до начала обработки. Есть уведомление либо задокументированное основание исключения.",
+      "requirement_type": "Уточнить",
+      "mandatory": true,
+      "priority": "P1",
+      "applicability": {
+        "feature": "ru"
+      },
+      "implementation": "Проверить ст. 22 и исключения до начала обработки",
+      "manual_test": "Сверить реестр, перечень целей и документы",
+      "automated_test": "Сверить перечень SDK и карточку обработки. Правовую оценку оставить специалисту. Контроль — Есть уведомление либо задокументированное основание исключения.",
+      "expected_result": "Есть уведомление либо задокументированное основание исключения",
+      "reason": "Предотвратить риск «нарушение прав либо требований к обработке данных».",
+      "failure_consequences": "Нарушение прав либо требований к обработке данных",
+      "source_ids": [
+        "Lr0"
+      ],
+      "section": "Статья 22. Уведомление об обработке персональных данных \\ КонсультантПлюс",
+      "confidence": "F",
+      "effective_from": null,
+      "effective_until": null,
+      "last_verified": "2026-12-29",
+      "next_review": "2026-12-30",
+      "sdk_version": null,
+      "region": [
+        "RU"
+      ],
+      "tags": [
+        "ALL",
+        "Право",
+        "Подача",
+        "ru"
+      ],
+      "related_requirements": [
+        "ALL-009",
+        "ALL-011"
+      ],
+      "revision": 1,
+      "currency_status": "verify",
+      "retest": true,
+      "history": [
+        "0.9.0 / 29.12.2026 / Lr0"
+      ]
+    },
+    {
+      "id": "ALL-011",
+      "platform": "ALL",
+      "platform_name": "Общие",
+      "category": "Право",
+      "subcategory": "Россия",
+      "stage": "Подача",
+      "title": "Трансграничная передача",
+      "description": "Классифицировать зарубежные SDK и получателей по ст. 12. Право передачи обосновано отдельно.",
+      "requirement_type": "Уточнить",
+      "mandatory": true,
+      "priority": "P0",
+      "applicability": {
+        "feature": "ru"
+      },
+      "implementation": "Классифицировать зарубежные SDK и получателей по ст. 12",
+      "manual_test": "Проверить уведомление и применимые ограничения до передачи",
+      "automated_test": "Сверить перечень SDK и карточку обработки. Правовую оценку оставить специалисту. Контроль — Право передачи обосновано отдельно.",
+      "expected_result": "Право передачи обосновано отдельно",
+      "reason": "Предотвратить риск «нарушение прав либо требований к обработке данных».",
+      "failure_consequences": "Нарушение прав либо требований к обработке данных",
+      "source_ids": [
+        "Ls0"
+      ],
+      "section": "Статья 12. Трансграничная передача персональных данных \\ КонсультантПлюс",
+      "confidence": "F",
+      "effective_from": null,
+      "effective_until": null,
+      "last_verified": "2026-12-29",
+      "next_review": "2026-12-30",
+      "sdk_version": null,
+      "region": [
+        "RU"
+      ],
+      "tags": [
+        "ALL",
+        "Право",
+        "Подача",
+        "ru"
+      ],
+      "related_requirements": [
+        "ALL-009",
+        "ALL-010"
+      ],
+      "revision": 1,
+      "currency_status": "verify",
+      "retest": true,
+      "history": [
+        "0.9.0 / 29.12.2026 / Ls0"
+      ]
+    },
+    {
+      "id": "ALL-012",
+      "platform": "ALL",
+      "platform_name": "Общие",
+      "category": "Право",
+      "subcategory": "Россия",
+      "stage": "Подача",
+      "title": "Отдельное согласие",
+      "description": "Когда основание — согласие, отделить его от других документов. Решение фиксируется отдельно и отзыв работает.",
+      "requirement_type": "Уточнить",
+      "mandatory": true,
+      "priority": "P1",
+      "applicability": {
+        "feature": "ru"
+      },
+      "implementation": "Когда основание — согласие, отделить его от других документов",
+      "manual_test": "Открыть форму и отозвать согласие",
+      "automated_test": "Сверить перечень SDK и карточку обработки. Правовую оценку оставить специалисту. Контроль — Решение фиксируется отдельно и отзыв работает.",
+      "expected_result": "Решение фиксируется отдельно и отзыв работает",
+      "reason": "Предотвратить риск «нарушение прав либо требований к обработке данных».",
+      "failure_consequences": "Нарушение прав либо требований к обработке данных",
+      "source_ids": [
+        "Lt0"
+      ],
+      "section": "Статья 9. Согласие субъекта персональных данных на обработку его персональных данных \\ КонсультантПлюс",
+      "confidence": "F",
+      "effective_from": null,
+      "effective_until": null,
+      "last_verified": "2026-12-29",
+      "next_review": "2026-12-30",
+      "sdk_version": null,
+      "region": [
+        "RU"
+      ],
+      "tags": [
+        "ALL",
+        "Право",
+        "Подача",
+        "ru"
+      ],
+      "related_requirements": [
+        "ALL-009",
+        "ALL-010"
+      ],
+      "revision": 1,
+      "currency_status": "verify",
+      "retest": true,
+      "history": [
+        "0.9.0 / 29.12.2026 / Lt0"
+      ]
+    },
+    {
+      "id": "ALL-013",
+      "platform": "ALL",
+      "platform_name": "Общие",
+      "category": "Право",
+      "subcategory": "Реклама",
+      "stage": "Подача",
+      "title": "Учёт интернет-рекламы в РФ",
+      "description": "Распределить обязанности по ст. 18.1 в договоре. Есть ответственный и доказательство исполнения либо исключение.",
+      "requirement_type": "Уточнить",
+      "mandatory": true,
+      "priority": "P0",
+      "applicability": {
+        "feature": "ads"
+      },
+      "implementation": "Распределить обязанности по ст. 18.1 в договоре",
+      "manual_test": "Сверить маркировку, рекламодателя, идентификатор и передачу данных через ОРД для применимого формата",
+      "automated_test": "Сверить перечень SDK и карточку обработки. Правовую оценку оставить специалисту. Контроль — Есть ответственный и доказательство исполнения либо исключение.",
+      "expected_result": "Есть ответственный и доказательство исполнения либо исключение",
+      "reason": "Предотвратить риск «нарушение прав либо требований к обработке данных».",
+      "failure_consequences": "Нарушение прав либо требований к обработке данных",
+      "source_ids": [
+        "La1"
+      ],
+      "section": "Статья 18.1. Реклама и социальная реклама в информационно-телекоммуникационной сети \"Интернет\" \\ КонсультантПлюс",
+      "confidence": "F",
+      "effective_from": null,
+      "effective_until": null,
+      "last_verified": "2026-12-29",
+      "next_review": "2026-12-30",
+      "sdk_version": null,
+      "region": [
+        "RU"
+      ],
+      "tags": [
+        "ALL",
+        "Право",
+        "Подача",
+        "ads"
+      ],
+      "related_requirements": [
+        "ALL-014"
+      ],
+      "revision": 1,
+      "currency_status": "verify",
+      "retest": true,
+      "history": [
+        "0.9.0 / 29.12.2026 / La1"
+      ]
+    },
+    {
+      "id": "ALL-014",
+      "platform": "ALL",
+      "platform_name": "Общие",
+      "category": "Право",
+      "subcategory": "Реклама",
+      "stage": "Подача",
+      "title": "Рекламные отчисления",
+      "description": "Проверить роль в цепочке и базу по ст. 18.2. Вывод о применимости и сумме подтверждён.",
+      "requirement_type": "Уточнить",
+      "mandatory": true,
+      "priority": "P1",
+      "applicability": {
+        "feature": "ads"
+      },
+      "implementation": "Проверить роль в цепочке и базу по ст. 18.2",
+      "manual_test": "Сопоставить договор и отчётность с уже удержанной суммой",
+      "automated_test": "Сверить перечень SDK и карточку обработки. Правовую оценку оставить специалисту. Контроль — Вывод о применимости и сумме подтверждён.",
+      "expected_result": "Вывод о применимости и сумме подтверждён",
+      "reason": "Предотвратить риск «нарушение прав либо требований к обработке данных».",
+      "failure_consequences": "Нарушение прав либо требований к обработке данных",
+      "source_ids": [
+        "La0"
+      ],
+      "section": "Статья 18.2. Обязательные отчисления за распространение рекламы в информационно-телекоммуникационной сети \"Интернет\" \\ КонсультантПлюс",
+      "confidence": "F",
+      "effective_from": null,
+      "effective_until": null,
+      "last_verified": "2026-12-29",
+      "next_review": "2026-12-30",
+      "sdk_version": null,
+      "region": [
+        "RU"
+      ],
+      "tags": [
+        "ALL",
+        "Право",
+        "Подача",
+        "ads"
+      ],
+      "related_requirements": [
+        "ALL-013"
+      ],
+      "revision": 1,
+      "currency_status": "verify",
+      "retest": true,
+      "history": [
+        "0.9.0 / 29.12.2026 / La0"
+      ]
+    },
+    {
+      "id": "ALL-015",
+      "platform": "ALL",
+      "platform_name": "Общие",
+      "category": "Право",
+      "subcategory": "Покупки",
+      "stage": "Подача",
+      "title": "Чек и возврат",
+      "description": "Зафиксировать продавца, агента и порядок формирования чека. Назначен ответственный, исключены пропуски и дубли.",
+      "requirement_type": "Уточнить",
+      "mandatory": true,
+      "priority": "P0",
+      "applicability": {
+        "feature": "pay"
+      },
+      "implementation": "Зафиксировать продавца, агента и порядок формирования чека",
+      "manual_test": "Проверить требуемые документы при покупке и возврате с бухгалтером",
+      "automated_test": "Сверить перечень SDK и карточку обработки. Правовую оценку оставить специалисту. Контроль — Назначен ответственный, исключены пропуски и дубли.",
+      "expected_result": "Назначен ответственный, исключены пропуски и дубли",
+      "reason": "Предотвратить риск «нарушение прав либо требований к обработке данных».",
+      "failure_consequences": "Нарушение прав либо требований к обработке данных",
+      "source_ids": [
+        "Lf0"
+      ],
+      "section": "Самозанятые обязаны формировать чеки и передавать их покупателям | ФНС России | 53 Новгородская область",
+      "confidence": "F",
+      "effective_from": null,
+      "effective_until": null,
+      "last_verified": "2026-12-29",
+      "next_review": "2026-12-30",
+      "sdk_version": null,
+      "region": [
+        "RU"
+      ],
+      "tags": [
+        "ALL",
+        "Право",
+        "Подача",
+        "pay"
+      ],
+      "related_requirements": [],
+      "revision": 1,
+      "currency_status": "verify",
+      "retest": true,
+      "history": [
+        "0.9.0 / 29.12.2026 / Lf0"
+      ]
+    },
+    {
+      "id": "ALL-016",
+      "platform": "ALL",
+      "platform_name": "Общие",
+      "category": "Право",
+      "subcategory": "Детская аудитория",
+      "stage": "Подача",
+      "title": "Детская аудитория США",
+      "description": "Оценить COPPA для детей до 13 лет и реального знания возраста. Нет сбора без необходимого согласия либо основания исключения.",
+      "requirement_type": "Уточнить",
+      "mandatory": true,
+      "priority": "P0",
+      "applicability": {
+        "feature": "kids"
+      },
+      "implementation": "Оценить COPPA для детей до 13 лет и реального знания возраста",
+      "manual_test": "Проверить детскую ветку и передачу идентификаторов третьим лицам",
+      "automated_test": "Сверить перечень SDK и карточку обработки. Правовую оценку оставить специалисту. Контроль — Нет сбора без необходимого согласия либо основания исключения.",
+      "expected_result": "Нет сбора без необходимого согласия либо основания исключения",
+      "reason": "Предотвратить риск «нарушение прав либо требований к обработке данных».",
+      "failure_consequences": "Нарушение прав либо требований к обработке данных",
+      "source_ids": [
+        "Lc0"
+      ],
+      "section": "FTC Warns Four Companies About Compliance with Children’s Privacy Law | Federal Trade Commission",
+      "confidence": "F",
+      "effective_from": null,
+      "effective_until": null,
+      "last_verified": "2026-12-29",
+      "next_review": "2026-12-30",
+      "sdk_version": null,
+      "region": [
+        "US"
+      ],
+      "tags": [
+        "ALL",
+        "Право",
+        "Подача",
+        "kids"
+      ],
+      "related_requirements": [],
+      "revision": 1,
+      "currency_status": "verify",
+      "retest": true,
+      "history": [
+        "0.9.0 / 29.12.2026 / Lc0"
+      ]
+    },
+    {
+      "id": "ALL-017",
+      "platform": "ALL",
+      "platform_name": "Общие",
+      "category": "Право",
+      "subcategory": "ЕЭЗ",
+      "stage": "Подача",
+      "title": "Аудитория ЕЭЗ",
+      "description": "Назначить правовое основание для каждой цели, проверить ст. 8 при согласии ребёнка. Установлена законная обработка по стране.",
+      "requirement_type": "Уточнить",
+      "mandatory": true,
+      "priority": "P0",
+      "applicability": {
+        "feature": "eu"
+      },
+      "implementation": "Назначить правовое основание для каждой цели, проверить ст. 8 при согласии ребёнка",
+      "manual_test": "Сверить национальный порог и родительскую процедуру",
+      "automated_test": "Сверить перечень SDK и карточку обработки. Правовую оценку оставить специалисту. Контроль — Установлена законная обработка по стране.",
+      "expected_result": "Установлена законная обработка по стране",
+      "reason": "Предотвратить риск «нарушение прав либо требований к обработке данных».",
+      "failure_consequences": "Нарушение прав либо требований к обработке данных",
+      "source_ids": [
+        "Ld0"
+      ],
+      "section": "Regulation - 2016/679 - EN - gdpr - EUR-Lex",
+      "confidence": "F",
+      "effective_from": null,
+      "effective_until": null,
+      "last_verified": "2026-12-29",
+      "next_review": "2026-12-30",
+      "sdk_version": null,
+      "region": [
+        "EEA"
+      ],
+      "tags": [
+        "ALL",
+        "Право",
+        "Подача",
+        "eu"
+      ],
+      "related_requirements": [],
+      "revision": 1,
+      "currency_status": "verify",
+      "retest": true,
+      "history": [
+        "0.9.0 / 29.12.2026 / Ld0"
+      ]
+    },
+    {
+      "id": "ALL-018",
+      "platform": "ALL",
+      "platform_name": "Общие",
+      "category": "Право",
+      "subcategory": "Контент игроков",
+      "stage": "Подача",
+      "title": "Жалоба на контент",
+      "description": "Добавить доступный механизм жалобы. Нарушение появляется в очереди.",
+      "requirement_type": "Критерий проекта",
+      "mandatory": true,
+      "priority": "P0",
+      "applicability": {
+        "feature": "ugc"
+      },
+      "implementation": "Добавить доступный механизм жалобы",
+      "manual_test": "Отправить тестовое сообщение модератору в стенде",
+      "automated_test": "Сверить перечень SDK и карточку обработки. Правовую оценку оставить специалисту. Контроль — Нарушение появляется в очереди.",
+      "expected_result": "Нарушение появляется в очереди",
+      "reason": "Предотвратить риск «нарушение прав либо требований к обработке данных».",
+      "failure_consequences": "Нарушение прав либо требований к обработке данных",
+      "source_ids": [
+        "A0",
+        "Editor"
+      ],
+      "section": "App Review Guidelines - Apple Developer",
+      "confidence": "E",
+      "effective_from": null,
+      "effective_until": null,
+      "last_verified": "2026-12-29",
+      "next_review": "2027-01-12",
+      "sdk_version": null,
+      "region": [
+        "по целевому рынку"
+      ],
+      "tags": [
+        "ALL",
+        "Право",
+        "Подача",
+        "ugc"
+      ],
+      "related_requirements": [
+        "ALL-019",
+        "ALL-020"
+      ],
+      "revision": 1,
+      "currency_status": "baseline",
+      "retest": true,
+      "history": [
+        "0.9.0 / 29.12.2026 / A0"
+      ]
+    },
+    {
+      "id": "ALL-019",
+      "platform": "ALL",
+      "platform_name": "Общие",
+      "category": "Право",
+      "subcategory": "Контент игроков",
+      "stage": "Подача",
+      "title": "Блокировка автора",
+      "description": "Привязать блокировку к устойчивому ID. Новые сообщения скрыты.",
+      "requirement_type": "Критерий проекта",
+      "mandatory": true,
+      "priority": "P0",
+      "applicability": {
+        "feature": "ugc"
+      },
+      "implementation": "Привязать блокировку к устойчивому ID",
+      "manual_test": "Заблокировать автора и вернуться в чат",
+      "automated_test": "Сверить перечень SDK и карточку обработки. Правовую оценку оставить специалисту. Контроль — Новые сообщения скрыты.",
+      "expected_result": "Новые сообщения скрыты",
+      "reason": "Предотвратить риск «нарушение прав либо требований к обработке данных».",
+      "failure_consequences": "Нарушение прав либо требований к обработке данных",
+      "source_ids": [
+        "A0",
+        "Editor"
+      ],
+      "section": "App Review Guidelines - Apple Developer",
+      "confidence": "E",
+      "effective_from": null,
+      "effective_until": null,
+      "last_verified": "2026-12-29",
+      "next_review": "2027-01-12",
+      "sdk_version": null,
+      "region": [
+        "по целевому рынку"
+      ],
+      "tags": [
+        "ALL",
+        "Право",
+        "Подача",
+        "ugc"
+      ],
+      "related_requirements": [
+        "ALL-018",
+        "ALL-020"
+      ],
+      "revision": 1,
+      "currency_status": "baseline",
+      "retest": true,
+      "history": [
+        "0.9.0 / 29.12.2026 / A0"
+      ]
+    },
+    {
+      "id": "ALL-020",
+      "platform": "ALL",
+      "platform_name": "Общие",
+      "category": "Право",
+      "subcategory": "Контент игроков",
+      "stage": "Подача",
+      "title": "Нежелательные публикации",
+      "description": "Ввести фильтр и регламент ответа. Модератор может убрать запись и уведомить пользователя.",
+      "requirement_type": "Критерий проекта",
+      "mandatory": true,
+      "priority": "P1",
+      "applicability": {
+        "feature": "ugc"
+      },
+      "implementation": "Ввести фильтр и регламент ответа",
+      "manual_test": "Проверить тестовое сообщение и ручную эскалацию",
+      "automated_test": "Сверить перечень SDK и карточку обработки. Правовую оценку оставить специалисту. Контроль — Модератор может убрать запись и уведомить пользователя.",
+      "expected_result": "Модератор может убрать запись и уведомить пользователя",
+      "reason": "Предотвратить риск «нарушение прав либо требований к обработке данных».",
+      "failure_consequences": "Нарушение прав либо требований к обработке данных",
+      "source_ids": [
+        "A0",
+        "Editor"
+      ],
+      "section": "App Review Guidelines - Apple Developer",
+      "confidence": "E",
+      "effective_from": null,
+      "effective_until": null,
+      "last_verified": "2026-12-29",
+      "next_review": "2027-01-12",
+      "sdk_version": null,
+      "region": [
+        "по целевому рынку"
+      ],
+      "tags": [
+        "ALL",
+        "Право",
+        "Подача",
+        "ugc"
+      ],
+      "related_requirements": [
+        "ALL-018",
+        "ALL-019"
+      ],
+      "revision": 1,
+      "currency_status": "baseline",
+      "retest": true,
+      "history": [
+        "0.9.0 / 29.12.2026 / A0"
+      ]
+    },
+    {
+      "id": "ALL-021",
+      "platform": "ALL",
+      "platform_name": "Общие",
+      "category": "Сборка",
+      "subcategory": "Всегда",
+      "stage": "Подача",
+      "title": "Изоляция каналов",
+      "description": "Собирать по белому списку зависимостей. Нет чужих SDK, адресов оплат или тестовых блоков.",
+      "requirement_type": "Критерий проекта",
+      "mandatory": true,
+      "priority": "P0",
+      "applicability": {
+        "feature": "-"
+      },
+      "implementation": "Собирать по белому списку зависимостей",
+      "manual_test": "Сравнить манифест сборки с целевым профилем",
+      "automated_test": "Проверить метаданные пакета и журнал первого старта в целевом окружении. Контроль — Нет чужих SDK, адресов оплат или тестовых блоков.",
+      "expected_result": "Нет чужих SDK, адресов оплат или тестовых блоков",
+      "reason": "Предотвратить риск «блокировка загрузки или запуска».",
+      "failure_consequences": "Блокировка загрузки или запуска",
+      "source_ids": [
+        "Editor"
+      ],
+      "section": "Инженерный регламент и сценарные оценки. См. 00_Research/Research_Methodology.md",
+      "confidence": "E",
+      "effective_from": null,
+      "effective_until": null,
+      "last_verified": "2026-12-29",
+      "next_review": "2027-01-12",
+      "sdk_version": null,
+      "region": [
+        "по целевому рынку"
+      ],
+      "tags": [
+        "ALL",
+        "Сборка",
+        "Подача",
+        "-"
+      ],
+      "related_requirements": [
+        "ALL-022",
+        "ALL-023"
+      ],
+      "revision": 1,
+      "currency_status": "baseline",
+      "retest": true,
+      "history": [
+        "0.9.0 / 29.12.2026 / Editor"
+      ]
+    },
+    {
+      "id": "ALL-022",
+      "platform": "ALL",
+      "platform_name": "Общие",
+      "category": "Сборка",
+      "subcategory": "Всегда",
+      "stage": "Подача",
+      "title": "Чистый запуск",
+      "description": "Показывать загрузку и тайм-аут с повтором. Главный экран доступен и получает ввод.",
+      "requirement_type": "Критерий проекта",
+      "mandatory": true,
+      "priority": "P0",
+      "applicability": {
+        "feature": "-"
+      },
+      "implementation": "Показывать загрузку и тайм-аут с повтором",
+      "manual_test": "Очистить тестовый профиль и открыть сборку дважды",
+      "automated_test": "Проверить метаданные пакета и журнал первого старта в целевом окружении. Контроль — Главный экран доступен и получает ввод.",
+      "expected_result": "Главный экран доступен и получает ввод",
+      "reason": "Предотвратить риск «блокировка загрузки или запуска».",
+      "failure_consequences": "Блокировка загрузки или запуска",
+      "source_ids": [
+        "Editor"
+      ],
+      "section": "Инженерный регламент и сценарные оценки. См. 00_Research/Research_Methodology.md",
+      "confidence": "E",
+      "effective_from": null,
+      "effective_until": null,
+      "last_verified": "2026-12-29",
+      "next_review": "2027-01-12",
+      "sdk_version": null,
+      "region": [
+        "по целевому рынку"
+      ],
+      "tags": [
+        "ALL",
+        "Сборка",
+        "Подача",
+        "-"
+      ],
+      "related_requirements": [
+        "ALL-021",
+        "ALL-023"
+      ],
+      "revision": 1,
+      "currency_status": "baseline",
+      "retest": true,
+      "history": [
+        "0.9.0 / 29.12.2026 / Editor"
+      ]
+    },
+    {
+      "id": "ALL-023",
+      "platform": "ALL",
+      "platform_name": "Общие",
+      "category": "Сборка",
+      "subcategory": "Всегда",
+      "stage": "Подача",
+      "title": "Недоступность сервиса",
+      "description": "Ограничить ожидание необязательной аналитики. Игра не ждёт аналитику бесконечно.",
+      "requirement_type": "Критерий проекта",
+      "mandatory": true,
+      "priority": "P1",
+      "applicability": {
+        "feature": "-"
+      },
+      "implementation": "Ограничить ожидание необязательной аналитики",
+      "manual_test": "В стенде заставить аналитику не отвечать",
+      "automated_test": "Проверить метаданные пакета и журнал первого старта в целевом окружении. Контроль — Игра не ждёт аналитику бесконечно.",
+      "expected_result": "Игра не ждёт аналитику бесконечно",
+      "reason": "Предотвратить риск «блокировка загрузки или запуска».",
+      "failure_consequences": "Блокировка загрузки или запуска",
+      "source_ids": [
+        "Editor"
+      ],
+      "section": "Инженерный регламент и сценарные оценки. См. 00_Research/Research_Methodology.md",
+      "confidence": "E",
+      "effective_from": null,
+      "effective_until": null,
+      "last_verified": "2026-12-29",
+      "next_review": "2027-01-12",
+      "sdk_version": null,
+      "region": [
+        "по целевому рынку"
+      ],
+      "tags": [
+        "ALL",
+        "Сборка",
+        "Подача",
+        "-"
+      ],
+      "related_requirements": [
+        "ALL-021",
+        "ALL-022"
+      ],
+      "revision": 1,
+      "currency_status": "baseline",
+      "retest": true,
+      "history": [
+        "0.9.0 / 29.12.2026 / Editor"
+      ]
+    },
+    {
+      "id": "ALL-024",
+      "platform": "ALL",
+      "platform_name": "Общие",
+      "category": "Сборка",
+      "subcategory": "Всегда",
+      "stage": "Подача",
+      "title": "Скорость запуска",
+      "description": "Задать бюджет времени до первого действия для устройства. Время укладывается в зафиксированную цель.",
+      "requirement_type": "Рекомендация",
+      "mandatory": false,
+      "priority": "P2",
+      "applicability": {
+        "feature": "-"
+      },
+      "implementation": "Задать бюджет времени до первого действия для устройства",
+      "manual_test": "Сравнить p75 холодного старта на той же сети с бюджетом",
+      "automated_test": "Проверить метаданные пакета и журнал первого старта в целевом окружении. Контроль — Время укладывается в зафиксированную цель.",
+      "expected_result": "Время укладывается в зафиксированную цель",
+      "reason": "Предотвратить риск «блокировка загрузки или запуска».",
+      "failure_consequences": "Блокировка загрузки или запуска",
+      "source_ids": [
+        "Editor"
+      ],
+      "section": "Инженерный регламент и сценарные оценки. См. 00_Research/Research_Methodology.md",
+      "confidence": "E",
+      "effective_from": null,
+      "effective_until": null,
+      "last_verified": "2026-12-29",
+      "next_review": "2027-01-12",
+      "sdk_version": null,
+      "region": [
+        "по целевому рынку"
+      ],
+      "tags": [
+        "ALL",
+        "Сборка",
+        "Подача",
+        "-"
+      ],
+      "related_requirements": [
+        "ALL-021",
+        "ALL-022"
+      ],
+      "revision": 1,
+      "currency_status": "baseline",
+      "retest": true,
+      "history": [
+        "0.9.0 / 29.12.2026 / Editor"
+      ]
+    },
+    {
+      "id": "ALL-025",
+      "platform": "ALL",
+      "platform_name": "Общие",
+      "category": "Сборка",
+      "subcategory": "Всегда",
+      "stage": "Подача",
+      "title": "Память",
+      "description": "Освобождать ресурсы сцены и слушатели. Нет устойчивого роста удержанных ресурсов после прогрева.",
+      "requirement_type": "Рекомендация",
+      "mandatory": false,
+      "priority": "P2",
+      "applicability": {
+        "feature": "-"
+      },
+      "implementation": "Освобождать ресурсы сцены и слушатели",
+      "manual_test": "Повторить переходы между сценами 20 раз",
+      "automated_test": "Проверить метаданные пакета и журнал первого старта в целевом окружении. Контроль — Нет устойчивого роста удержанных ресурсов после прогрева.",
+      "expected_result": "Нет устойчивого роста удержанных ресурсов после прогрева",
+      "reason": "Предотвратить риск «блокировка загрузки или запуска».",
+      "failure_consequences": "Блокировка загрузки или запуска",
+      "source_ids": [
+        "Editor"
+      ],
+      "section": "Инженерный регламент и сценарные оценки. См. 00_Research/Research_Methodology.md",
+      "confidence": "E",
+      "effective_from": null,
+      "effective_until": null,
+      "last_verified": "2026-12-29",
+      "next_review": "2027-01-12",
+      "sdk_version": null,
+      "region": [
+        "по целевому рынку"
+      ],
+      "tags": [
+        "ALL",
+        "Сборка",
+        "Подача",
+        "-"
+      ],
+      "related_requirements": [
+        "ALL-021",
+        "ALL-022"
+      ],
+      "revision": 1,
+      "currency_status": "baseline",
+      "retest": true,
+      "history": [
+        "0.9.0 / 29.12.2026 / Editor"
+      ]
+    },
+    {
+      "id": "ALL-026",
+      "platform": "ALL",
+      "platform_name": "Общие",
+      "category": "Интерфейс",
+      "subcategory": "Всегда",
+      "stage": "Подача",
+      "title": "Полезная область",
+      "description": "Привязать HUD к safe area. Кнопки доступны целиком.",
+      "requirement_type": "Критерий проекта",
+      "mandatory": true,
+      "priority": "P1",
+      "applicability": {
+        "feature": "-"
+      },
+      "implementation": "Привязать HUD к safe area",
+      "manual_test": "Открыть на устройстве с вырезом и системной панелью",
+      "automated_test": "Снимки экрана и проверка попадания по координатам. На физическом устройстве подтвердить вручную. Контроль — Кнопки доступны целиком.",
+      "expected_result": "Кнопки доступны целиком",
+      "reason": "Предотвратить риск «непроходимый сценарий на устройстве».",
+      "failure_consequences": "Непроходимый сценарий на устройстве",
+      "source_ids": [
+        "Zo0",
+        "Editor"
+      ],
+      "section": "Emulation | Playwright",
+      "confidence": "E",
+      "effective_from": null,
+      "effective_until": null,
+      "last_verified": "2026-12-29",
+      "next_review": "2027-01-12",
+      "sdk_version": null,
+      "region": [
+        "по целевому рынку"
+      ],
+      "tags": [
+        "ALL",
+        "Интерфейс",
+        "Подача",
+        "-"
+      ],
+      "related_requirements": [
+        "ALL-027",
+        "ALL-028"
+      ],
+      "revision": 1,
+      "currency_status": "baseline",
+      "retest": true,
+      "history": [
+        "0.9.0 / 29.12.2026 / Zo0"
+      ]
+    },
+    {
+      "id": "ALL-027",
+      "platform": "ALL",
+      "platform_name": "Общие",
+      "category": "Интерфейс",
+      "subcategory": "Всегда",
+      "stage": "Подача",
+      "title": "Изменение окна",
+      "description": "Пересчитывать координаты тапов вместе с canvas. Позиция ввода совпадает с графикой.",
+      "requirement_type": "Критерий проекта",
+      "mandatory": true,
+      "priority": "P1",
+      "applicability": {
+        "feature": "-"
+      },
+      "implementation": "Пересчитывать координаты тапов вместе с canvas",
+      "manual_test": "Изменить ширину и нажать на края кнопок",
+      "automated_test": "Снимки экрана и проверка попадания по координатам. На физическом устройстве подтвердить вручную. Контроль — Позиция ввода совпадает с графикой.",
+      "expected_result": "Позиция ввода совпадает с графикой",
+      "reason": "Предотвратить риск «непроходимый сценарий на устройстве».",
+      "failure_consequences": "Непроходимый сценарий на устройстве",
+      "source_ids": [
+        "Zo0",
+        "Editor"
+      ],
+      "section": "Emulation | Playwright",
+      "confidence": "E",
+      "effective_from": null,
+      "effective_until": null,
+      "last_verified": "2026-12-29",
+      "next_review": "2027-01-12",
+      "sdk_version": null,
+      "region": [
+        "по целевому рынку"
+      ],
+      "tags": [
+        "ALL",
+        "Интерфейс",
+        "Подача",
+        "-"
+      ],
+      "related_requirements": [
+        "ALL-026",
+        "ALL-028"
+      ],
+      "revision": 1,
+      "currency_status": "baseline",
+      "retest": true,
+      "history": [
+        "0.9.0 / 29.12.2026 / Zo0"
+      ]
+    },
+    {
+      "id": "ALL-028",
+      "platform": "ALL",
+      "platform_name": "Общие",
+      "category": "Интерфейс",
+      "subcategory": "Всегда",
+      "stage": "Подача",
+      "title": "Игровой цикл",
+      "description": "Показать цель и способ управления до первого обязательного шага. Доступен следующий раунд.",
+      "requirement_type": "Критерий проекта",
+      "mandatory": true,
+      "priority": "P1",
+      "applicability": {
+        "feature": "-"
+      },
+      "implementation": "Показать цель и способ управления до первого обязательного шага",
+      "manual_test": "С чистого профиля пройти раунд без подсказок автора",
+      "automated_test": "Снимки экрана и проверка попадания по координатам. На физическом устройстве подтвердить вручную. Контроль — Доступен следующий раунд.",
+      "expected_result": "Доступен следующий раунд",
+      "reason": "Предотвратить риск «непроходимый сценарий на устройстве».",
+      "failure_consequences": "Непроходимый сценарий на устройстве",
+      "source_ids": [
+        "Editor"
+      ],
+      "section": "Инженерный регламент и сценарные оценки. См. 00_Research/Research_Methodology.md",
+      "confidence": "E",
+      "effective_from": null,
+      "effective_until": null,
+      "last_verified": "2026-12-29",
+      "next_review": "2027-01-12",
+      "sdk_version": null,
+      "region": [
+        "по целевому рынку"
+      ],
+      "tags": [
+        "ALL",
+        "Интерфейс",
+        "Подача",
+        "-"
+      ],
+      "related_requirements": [
+        "ALL-026",
+        "ALL-027"
+      ],
+      "revision": 1,
+      "currency_status": "baseline",
+      "retest": true,
+      "history": [
+        "0.9.0 / 29.12.2026 / Editor"
+      ]
+    },
+    {
+      "id": "ALL-029",
+      "platform": "ALL",
+      "platform_name": "Общие",
+      "category": "Интерфейс",
+      "subcategory": "Всегда",
+      "stage": "Подача",
+      "title": "Выход из тупика",
+      "description": "Добавить перезапуск или отмену хода. Доступен новый старт без перезагрузки программы.",
+      "requirement_type": "Критерий проекта",
+      "mandatory": true,
+      "priority": "P1",
+      "applicability": {
+        "feature": "-"
+      },
+      "implementation": "Добавить перезапуск или отмену хода",
+      "manual_test": "Создать проигрыш и повторить попытку",
+      "automated_test": "Снимки экрана и проверка попадания по координатам. На физическом устройстве подтвердить вручную. Контроль — Доступен новый старт без перезагрузки программы.",
+      "expected_result": "Доступен новый старт без перезагрузки программы",
+      "reason": "Предотвратить риск «непроходимый сценарий на устройстве».",
+      "failure_consequences": "Непроходимый сценарий на устройстве",
+      "source_ids": [
+        "Editor"
+      ],
+      "section": "Инженерный регламент и сценарные оценки. См. 00_Research/Research_Methodology.md",
+      "confidence": "E",
+      "effective_from": null,
+      "effective_until": null,
+      "last_verified": "2026-12-29",
+      "next_review": "2027-01-12",
+      "sdk_version": null,
+      "region": [
+        "по целевому рынку"
+      ],
+      "tags": [
+        "ALL",
+        "Интерфейс",
+        "Подача",
+        "-"
+      ],
+      "related_requirements": [
+        "ALL-026",
+        "ALL-027"
+      ],
+      "revision": 1,
+      "currency_status": "baseline",
+      "retest": true,
+      "history": [
+        "0.9.0 / 29.12.2026 / Editor"
+      ]
+    },
+    {
+      "id": "ALL-030",
+      "platform": "ALL",
+      "platform_name": "Общие",
+      "category": "Интерфейс",
+      "subcategory": "Всегда",
+      "stage": "Подача",
+      "title": "Длина перевода",
+      "description": "Разрешить перенос и запас для длинных строк. Цена, валюта и действие не обрезаны.",
+      "requirement_type": "Рекомендация",
+      "mandatory": false,
+      "priority": "P2",
+      "applicability": {
+        "feature": "-"
+      },
+      "implementation": "Разрешить перенос и запас для длинных строк",
+      "manual_test": "Пройти меню с псевдопереводом на треть длиннее",
+      "automated_test": "Снимки экрана и проверка попадания по координатам. На физическом устройстве подтвердить вручную. Контроль — Цена, валюта и действие не обрезаны.",
+      "expected_result": "Цена, валюта и действие не обрезаны",
+      "reason": "Предотвратить риск «непроходимый сценарий на устройстве».",
+      "failure_consequences": "Непроходимый сценарий на устройстве",
+      "source_ids": [
+        "Editor"
+      ],
+      "section": "Инженерный регламент и сценарные оценки. См. 00_Research/Research_Methodology.md",
+      "confidence": "E",
+      "effective_from": null,
+      "effective_until": null,
+      "last_verified": "2026-12-29",
+      "next_review": "2027-01-12",
+      "sdk_version": null,
+      "region": [
+        "по целевому рынку"
+      ],
+      "tags": [
+        "ALL",
+        "Интерфейс",
+        "Подача",
+        "-"
+      ],
+      "related_requirements": [
+        "ALL-026",
+        "ALL-027"
+      ],
+      "revision": 1,
+      "currency_status": "baseline",
+      "retest": true,
+      "history": [
+        "0.9.0 / 29.12.2026 / Editor"
+      ]
+    },
+    {
+      "id": "ALL-031",
+      "platform": "ALL",
+      "platform_name": "Общие",
+      "category": "Интерфейс",
+      "subcategory": "Всегда",
+      "stage": "Подача",
+      "title": "Доступность цвета",
+      "description": "Добавить подписи к цветовым состояниям. Победа, ошибка и выбор различимы.",
+      "requirement_type": "Рекомендация",
+      "mandatory": false,
+      "priority": "P3",
+      "applicability": {
+        "feature": "-"
+      },
+      "implementation": "Добавить подписи к цветовым состояниям",
+      "manual_test": "Просмотреть в оттенках серого",
+      "automated_test": "Снимки экрана и проверка попадания по координатам. На физическом устройстве подтвердить вручную. Контроль — Победа, ошибка и выбор различимы.",
+      "expected_result": "Победа, ошибка и выбор различимы",
+      "reason": "Предотвратить риск «непроходимый сценарий на устройстве».",
+      "failure_consequences": "Непроходимый сценарий на устройстве",
+      "source_ids": [
+        "Editor"
+      ],
+      "section": "Инженерный регламент и сценарные оценки. См. 00_Research/Research_Methodology.md",
+      "confidence": "E",
+      "effective_from": null,
+      "effective_until": null,
+      "last_verified": "2026-12-29",
+      "next_review": "2027-01-12",
+      "sdk_version": null,
+      "region": [
+        "по целевому рынку"
+      ],
+      "tags": [
+        "ALL",
+        "Интерфейс",
+        "Подача",
+        "-"
+      ],
+      "related_requirements": [
+        "ALL-026",
+        "ALL-027"
+      ],
+      "revision": 1,
+      "currency_status": "baseline",
+      "retest": true,
+      "history": [
+        "0.9.0 / 29.12.2026 / Editor"
+      ]
+    },
+    {
+      "id": "ALL-032",
+      "platform": "ALL",
+      "platform_name": "Общие",
+      "category": "Пауза",
+      "subcategory": "Всегда",
+      "stage": "Подача",
+      "title": "Скрытие игры",
+      "description": "Установить причину паузы при уходе в фон. Локальный счётчик раунда не меняется, сетевое время сверяется с сервером.",
+      "requirement_type": "Критерий проекта",
+      "mandatory": true,
+      "priority": "P0",
+      "applicability": {
+        "feature": "-"
+      },
+      "implementation": "Установить причину паузы при уходе в фон",
+      "manual_test": "Свернуть во время раунда и подождать",
+      "automated_test": "Проиграть последовательность событий, проверить часы, ввод и состояние микшера. Контроль — Локальный счётчик раунда не меняется, сетевое время сверяется с сервером.",
+      "expected_result": "Локальный счётчик раунда не меняется, сетевое время сверяется с сервером",
+      "reason": "Предотвратить риск «фоновый звук или потеря хода».",
+      "failure_consequences": "Фоновый звук или потеря хода",
+      "source_ids": [
+        "Editor"
+      ],
+      "section": "Инженерный регламент и сценарные оценки. См. 00_Research/Research_Methodology.md",
+      "confidence": "E",
+      "effective_from": null,
+      "effective_until": null,
+      "last_verified": "2026-12-29",
+      "next_review": "2027-01-12",
+      "sdk_version": null,
+      "region": [
+        "по целевому рынку"
+      ],
+      "tags": [
+        "ALL",
+        "Пауза",
+        "Подача",
+        "-"
+      ],
+      "related_requirements": [
+        "ALL-033",
+        "ALL-034"
+      ],
+      "revision": 1,
+      "currency_status": "baseline",
+      "retest": true,
+      "history": [
+        "0.9.0 / 29.12.2026 / Editor"
+      ]
+    },
+    {
+      "id": "ALL-033",
+      "platform": "ALL",
+      "platform_name": "Общие",
+      "category": "Пауза",
+      "subcategory": "Всегда",
+      "stage": "Подача",
+      "title": "Восстановление звука",
+      "description": "Хранить пользовательский mute независимо от фокуса. Звук не включён принудительно.",
+      "requirement_type": "Критерий проекта",
+      "mandatory": true,
+      "priority": "P1",
+      "applicability": {
+        "feature": "-"
+      },
+      "implementation": "Хранить пользовательский mute независимо от фокуса",
+      "manual_test": "Отключить музыку и вернуться из фона",
+      "automated_test": "Проиграть последовательность событий, проверить часы, ввод и состояние микшера. Контроль — Звук не включён принудительно.",
+      "expected_result": "Звук не включён принудительно",
+      "reason": "Предотвратить риск «фоновый звук или потеря хода».",
+      "failure_consequences": "Фоновый звук или потеря хода",
+      "source_ids": [
+        "Editor"
+      ],
+      "section": "Инженерный регламент и сценарные оценки. См. 00_Research/Research_Methodology.md",
+      "confidence": "E",
+      "effective_from": null,
+      "effective_until": null,
+      "last_verified": "2026-12-29",
+      "next_review": "2027-01-12",
+      "sdk_version": null,
+      "region": [
+        "по целевому рынку"
+      ],
+      "tags": [
+        "ALL",
+        "Пауза",
+        "Подача",
+        "-"
+      ],
+      "related_requirements": [
+        "ALL-032",
+        "ALL-034"
+      ],
+      "revision": 1,
+      "currency_status": "baseline",
+      "retest": true,
+      "history": [
+        "0.9.0 / 29.12.2026 / Editor"
+      ]
+    },
+    {
+      "id": "ALL-034",
+      "platform": "ALL",
+      "platform_name": "Общие",
+      "category": "Пауза",
+      "subcategory": "Всегда",
+      "stage": "Подача",
+      "title": "Наложенная пауза",
+      "description": "Отдельно учитывать меню, фон, рекламу и оплату. До закрытия меню игра стоит.",
+      "requirement_type": "Критерий проекта",
+      "mandatory": true,
+      "priority": "P1",
+      "applicability": {
+        "feature": "-"
+      },
+      "implementation": "Отдельно учитывать меню, фон, рекламу и оплату",
+      "manual_test": "Снять фоновую паузу поверх меню",
+      "automated_test": "Проиграть последовательность событий, проверить часы, ввод и состояние микшера. Контроль — До закрытия меню игра стоит.",
+      "expected_result": "До закрытия меню игра стоит",
+      "reason": "Предотвратить риск «фоновый звук или потеря хода».",
+      "failure_consequences": "Фоновый звук или потеря хода",
+      "source_ids": [
+        "Editor"
+      ],
+      "section": "Инженерный регламент и сценарные оценки. См. 00_Research/Research_Methodology.md",
+      "confidence": "E",
+      "effective_from": null,
+      "effective_until": null,
+      "last_verified": "2026-12-29",
+      "next_review": "2027-01-12",
+      "sdk_version": null,
+      "region": [
+        "по целевому рынку"
+      ],
+      "tags": [
+        "ALL",
+        "Пауза",
+        "Подача",
+        "-"
+      ],
+      "related_requirements": [
+        "ALL-032",
+        "ALL-033"
+      ],
+      "revision": 1,
+      "currency_status": "baseline",
+      "retest": true,
+      "history": [
+        "0.9.0 / 29.12.2026 / Editor"
+      ]
+    },
+    {
+      "id": "ALL-035",
+      "platform": "ALL",
+      "platform_name": "Общие",
+      "category": "Пауза",
+      "subcategory": "Всегда",
+      "stage": "Подача",
+      "title": "Повтор событий",
+      "description": "Сделать обработку событий идемпотентной. Активен один цикл обновления.",
+      "requirement_type": "Критерий проекта",
+      "mandatory": true,
+      "priority": "P1",
+      "applicability": {
+        "feature": "-"
+      },
+      "implementation": "Сделать обработку событий идемпотентной",
+      "manual_test": "Дважды послать событие resume",
+      "automated_test": "Проиграть последовательность событий, проверить часы, ввод и состояние микшера. Контроль — Активен один цикл обновления.",
+      "expected_result": "Активен один цикл обновления",
+      "reason": "Предотвратить риск «фоновый звук или потеря хода».",
+      "failure_consequences": "Фоновый звук или потеря хода",
+      "source_ids": [
+        "Editor"
+      ],
+      "section": "Инженерный регламент и сценарные оценки. См. 00_Research/Research_Methodology.md",
+      "confidence": "E",
+      "effective_from": null,
+      "effective_until": null,
+      "last_verified": "2026-12-29",
+      "next_review": "2027-01-12",
+      "sdk_version": null,
+      "region": [
+        "по целевому рынку"
+      ],
+      "tags": [
+        "ALL",
+        "Пауза",
+        "Подача",
+        "-"
+      ],
+      "related_requirements": [
+        "ALL-032",
+        "ALL-033"
+      ],
+      "revision": 1,
+      "currency_status": "baseline",
+      "retest": true,
+      "history": [
+        "0.9.0 / 29.12.2026 / Editor"
+      ]
+    },
+    {
+      "id": "ALL-036",
+      "platform": "ALL",
+      "platform_name": "Общие",
+      "category": "Данные",
+      "subcategory": "Всегда",
+      "stage": "Подача",
+      "title": "Прогресс",
+      "description": "Сохранять контрольную точку при изменении. Последний результат доступен.",
+      "requirement_type": "Критерий проекта",
+      "mandatory": true,
+      "priority": "P0",
+      "applicability": {
+        "feature": "-"
+      },
+      "implementation": "Сохранять контрольную точку при изменении",
+      "manual_test": "Пройти уровень, немедленно закрыть и открыть",
+      "automated_test": "Сравнить снимки сохранений, ID пользователя и ревизии до и после перезапуска. Контроль — Последний результат доступен.",
+      "expected_result": "Последний результат доступен",
+      "reason": "Предотвратить риск «утрата прогресса либо смешение профилей».",
+      "failure_consequences": "Утрата прогресса либо смешение профилей",
+      "source_ids": [
+        "Editor"
+      ],
+      "section": "Инженерный регламент и сценарные оценки. См. 00_Research/Research_Methodology.md",
+      "confidence": "E",
+      "effective_from": null,
+      "effective_until": null,
+      "last_verified": "2026-12-29",
+      "next_review": "2027-01-12",
+      "sdk_version": null,
+      "region": [
+        "по целевому рынку"
+      ],
+      "tags": [
+        "ALL",
+        "Данные",
+        "Подача",
+        "-"
+      ],
+      "related_requirements": [
+        "ALL-037"
+      ],
+      "revision": 1,
+      "currency_status": "baseline",
+      "retest": true,
+      "history": [
+        "0.9.0 / 29.12.2026 / Editor"
+      ]
+    },
+    {
+      "id": "ALL-037",
+      "platform": "ALL",
+      "platform_name": "Общие",
+      "category": "Данные",
+      "subcategory": "Всегда",
+      "stage": "Подача",
+      "title": "Ошибка записи",
+      "description": "Сохранять предыдущую валидную ревизию. Есть сообщение или повтор, старая копия цела.",
+      "requirement_type": "Критерий проекта",
+      "mandatory": true,
+      "priority": "P1",
+      "applicability": {
+        "feature": "-"
+      },
+      "implementation": "Сохранять предыдущую валидную ревизию",
+      "manual_test": "Эмулировать исчерпание квоты хранилища",
+      "automated_test": "Сравнить снимки сохранений, ID пользователя и ревизии до и после перезапуска. Контроль — Есть сообщение или повтор, старая копия цела.",
+      "expected_result": "Есть сообщение или повтор, старая копия цела",
+      "reason": "Предотвратить риск «утрата прогресса либо смешение профилей».",
+      "failure_consequences": "Утрата прогресса либо смешение профилей",
+      "source_ids": [
+        "Editor"
+      ],
+      "section": "Инженерный регламент и сценарные оценки. См. 00_Research/Research_Methodology.md",
+      "confidence": "E",
+      "effective_from": null,
+      "effective_until": null,
+      "last_verified": "2026-12-29",
+      "next_review": "2027-01-12",
+      "sdk_version": null,
+      "region": [
+        "по целевому рынку"
+      ],
+      "tags": [
+        "ALL",
+        "Данные",
+        "Подача",
+        "-"
+      ],
+      "related_requirements": [
+        "ALL-036"
+      ],
+      "revision": 1,
+      "currency_status": "baseline",
+      "retest": true,
+      "history": [
+        "0.9.0 / 29.12.2026 / Editor"
+      ]
+    },
+    {
+      "id": "ALL-038",
+      "platform": "ALL",
+      "platform_name": "Общие",
+      "category": "Данные",
+      "subcategory": "Вход",
+      "stage": "Подача",
+      "title": "Смена игрока",
+      "description": "Разнести кэш по проекту, сети и ID. Данные A не показаны B.",
+      "requirement_type": "Критерий проекта",
+      "mandatory": true,
+      "priority": "P0",
+      "applicability": {
+        "feature": "auth"
+      },
+      "implementation": "Разнести кэш по проекту, сети и ID",
+      "manual_test": "Выйти из A и войти в B",
+      "automated_test": "Сравнить снимки сохранений, ID пользователя и ревизии до и после перезапуска. Контроль — Данные A не показаны B.",
+      "expected_result": "Данные A не показаны B",
+      "reason": "Предотвратить риск «утрата прогресса либо смешение профилей».",
+      "failure_consequences": "Утрата прогресса либо смешение профилей",
+      "source_ids": [
+        "Editor"
+      ],
+      "section": "Инженерный регламент и сценарные оценки. См. 00_Research/Research_Methodology.md",
+      "confidence": "E",
+      "effective_from": null,
+      "effective_until": null,
+      "last_verified": "2026-12-29",
+      "next_review": "2027-01-12",
+      "sdk_version": null,
+      "region": [
+        "по целевому рынку"
+      ],
+      "tags": [
+        "ALL",
+        "Данные",
+        "Подача",
+        "auth"
+      ],
+      "related_requirements": [
+        "ALL-039"
+      ],
+      "revision": 1,
+      "currency_status": "baseline",
+      "retest": true,
+      "history": [
+        "0.9.0 / 29.12.2026 / Editor"
+      ]
+    },
+    {
+      "id": "ALL-039",
+      "platform": "ALL",
+      "platform_name": "Общие",
+      "category": "Данные",
+      "subcategory": "Вход",
+      "stage": "Подача",
+      "title": "Отказ от входа",
+      "description": "Обработать закрытие диалога. Возврат к допустимому экрану без цикла входа.",
+      "requirement_type": "Критерий проекта",
+      "mandatory": true,
+      "priority": "P1",
+      "applicability": {
+        "feature": "auth"
+      },
+      "implementation": "Обработать закрытие диалога",
+      "manual_test": "Нажать отмену на экране аккаунта",
+      "automated_test": "Сравнить снимки сохранений, ID пользователя и ревизии до и после перезапуска. Контроль — Возврат к допустимому экрану без цикла входа.",
+      "expected_result": "Возврат к допустимому экрану без цикла входа",
+      "reason": "Предотвратить риск «утрата прогресса либо смешение профилей».",
+      "failure_consequences": "Утрата прогресса либо смешение профилей",
+      "source_ids": [
+        "Editor"
+      ],
+      "section": "Инженерный регламент и сценарные оценки. См. 00_Research/Research_Methodology.md",
+      "confidence": "E",
+      "effective_from": null,
+      "effective_until": null,
+      "last_verified": "2026-12-29",
+      "next_review": "2027-01-12",
+      "sdk_version": null,
+      "region": [
+        "по целевому рынку"
+      ],
+      "tags": [
+        "ALL",
+        "Данные",
+        "Подача",
+        "auth"
+      ],
+      "related_requirements": [
+        "ALL-038"
+      ],
+      "revision": 1,
+      "currency_status": "baseline",
+      "retest": true,
+      "history": [
+        "0.9.0 / 29.12.2026 / Editor"
+      ]
+    },
+    {
+      "id": "ALL-040",
+      "platform": "ALL",
+      "platform_name": "Общие",
+      "category": "Данные",
+      "subcategory": "Сервер",
+      "stage": "Подача",
+      "title": "Конфликт двух устройств",
+      "description": "Сравнивать версии сохранений на сервере. Нет тихой перезаписи прогресса.",
+      "requirement_type": "Критерий проекта",
+      "mandatory": true,
+      "priority": "P0",
+      "applicability": {
+        "feature": "backend"
+      },
+      "implementation": "Сравнивать версии сохранений на сервере",
+      "manual_test": "Отправить старую ревизию после новой",
+      "automated_test": "Сравнить снимки сохранений, ID пользователя и ревизии до и после перезапуска. Контроль — Нет тихой перезаписи прогресса.",
+      "expected_result": "Нет тихой перезаписи прогресса",
+      "reason": "Предотвратить риск «утрата прогресса либо смешение профилей».",
+      "failure_consequences": "Утрата прогресса либо смешение профилей",
+      "source_ids": [
+        "Editor"
+      ],
+      "section": "Инженерный регламент и сценарные оценки. См. 00_Research/Research_Methodology.md",
+      "confidence": "E",
+      "effective_from": null,
+      "effective_until": null,
+      "last_verified": "2026-12-29",
+      "next_review": "2027-01-12",
+      "sdk_version": null,
+      "region": [
+        "по целевому рынку"
+      ],
+      "tags": [
+        "ALL",
+        "Данные",
+        "Подача",
+        "backend"
+      ],
+      "related_requirements": [
+        "ALL-041"
+      ],
+      "revision": 1,
+      "currency_status": "baseline",
+      "retest": true,
+      "history": [
+        "0.9.0 / 29.12.2026 / Editor"
+      ]
+    },
+    {
+      "id": "ALL-041",
+      "platform": "ALL",
+      "platform_name": "Общие",
+      "category": "Данные",
+      "subcategory": "Сервер",
+      "stage": "Подача",
+      "title": "Повторное подключение",
+      "description": "Восстанавливать незавершённую очередь сохранений. Изменения отправлены единожды.",
+      "requirement_type": "Критерий проекта",
+      "mandatory": true,
+      "priority": "P0",
+      "applicability": {
+        "feature": "backend"
+      },
+      "implementation": "Восстанавливать незавершённую очередь сохранений",
+      "manual_test": "Отключить связь, сохранить, вернуть сеть",
+      "automated_test": "Сравнить снимки сохранений, ID пользователя и ревизии до и после перезапуска. Контроль — Изменения отправлены единожды.",
+      "expected_result": "Изменения отправлены единожды",
+      "reason": "Предотвратить риск «утрата прогресса либо смешение профилей».",
+      "failure_consequences": "Утрата прогресса либо смешение профилей",
+      "source_ids": [
+        "Editor"
+      ],
+      "section": "Инженерный регламент и сценарные оценки. См. 00_Research/Research_Methodology.md",
+      "confidence": "E",
+      "effective_from": null,
+      "effective_until": null,
+      "last_verified": "2026-12-29",
+      "next_review": "2027-01-12",
+      "sdk_version": null,
+      "region": [
+        "по целевому рынку"
+      ],
+      "tags": [
+        "ALL",
+        "Данные",
+        "Подача",
+        "backend"
+      ],
+      "related_requirements": [
+        "ALL-040"
+      ],
+      "revision": 1,
+      "currency_status": "baseline",
+      "retest": true,
+      "history": [
+        "0.9.0 / 29.12.2026 / Editor"
+      ]
+    },
+    {
+      "id": "ALL-042",
+      "platform": "ALL",
+      "platform_name": "Общие",
+      "category": "Данные",
+      "subcategory": "Мультиплеер",
+      "stage": "Подача",
+      "title": "Переподключение к матчу",
+      "description": "Получать снимок состояния от сервера. Не создан второй игрок или ход.",
+      "requirement_type": "Критерий проекта",
+      "mandatory": true,
+      "priority": "P1",
+      "applicability": {
+        "feature": "multi"
+      },
+      "implementation": "Получать снимок состояния от сервера",
+      "manual_test": "Потерять сеть во время хода и вернуться",
+      "automated_test": "Сравнить снимки сохранений, ID пользователя и ревизии до и после перезапуска. Контроль — Не создан второй игрок или ход.",
+      "expected_result": "Не создан второй игрок или ход",
+      "reason": "Предотвратить риск «утрата прогресса либо смешение профилей».",
+      "failure_consequences": "Утрата прогресса либо смешение профилей",
+      "source_ids": [
+        "Editor"
+      ],
+      "section": "Инженерный регламент и сценарные оценки. См. 00_Research/Research_Methodology.md",
+      "confidence": "E",
+      "effective_from": null,
+      "effective_until": null,
+      "last_verified": "2026-12-29",
+      "next_review": "2027-01-12",
+      "sdk_version": null,
+      "region": [
+        "по целевому рынку"
+      ],
+      "tags": [
+        "ALL",
+        "Данные",
+        "Подача",
+        "multi"
+      ],
+      "related_requirements": [
+        "ALL-043"
+      ],
+      "revision": 1,
+      "currency_status": "baseline",
+      "retest": true,
+      "history": [
+        "0.9.0 / 29.12.2026 / Editor"
+      ]
+    },
+    {
+      "id": "ALL-043",
+      "platform": "ALL",
+      "platform_name": "Общие",
+      "category": "Данные",
+      "subcategory": "Мультиплеер",
+      "stage": "Подача",
+      "title": "Пустая очередь",
+      "description": "Задать выход из поиска матча. Доступны меню и повтор поиска.",
+      "requirement_type": "Критерий проекта",
+      "mandatory": true,
+      "priority": "P1",
+      "applicability": {
+        "feature": "multi"
+      },
+      "implementation": "Задать выход из поиска матча",
+      "manual_test": "Отменить поиск на новом аккаунте",
+      "automated_test": "Сравнить снимки сохранений, ID пользователя и ревизии до и после перезапуска. Контроль — Доступны меню и повтор поиска.",
+      "expected_result": "Доступны меню и повтор поиска",
+      "reason": "Предотвратить риск «утрата прогресса либо смешение профилей».",
+      "failure_consequences": "Утрата прогресса либо смешение профилей",
+      "source_ids": [
+        "Editor"
+      ],
+      "section": "Инженерный регламент и сценарные оценки. См. 00_Research/Research_Methodology.md",
+      "confidence": "E",
+      "effective_from": null,
+      "effective_until": null,
+      "last_verified": "2026-12-29",
+      "next_review": "2027-01-12",
+      "sdk_version": null,
+      "region": [
+        "по целевому рынку"
+      ],
+      "tags": [
+        "ALL",
+        "Данные",
+        "Подача",
+        "multi"
+      ],
+      "related_requirements": [
+        "ALL-042"
+      ],
+      "revision": 1,
+      "currency_status": "baseline",
+      "retest": true,
+      "history": [
+        "0.9.0 / 29.12.2026 / Editor"
+      ]
+    },
+    {
+      "id": "ALL-044",
+      "platform": "ALL",
+      "platform_name": "Общие",
+      "category": "Реклама",
+      "subcategory": "Реклама",
+      "stage": "Подача",
+      "title": "Допуск рекламной сети",
+      "description": "Сопоставить правила площадки, сети, региона и возраста. Подтверждены обе стороны, при сомнении формат отключён.",
+      "requirement_type": "Уточнить",
+      "mandatory": true,
+      "priority": "P0",
+      "applicability": {
+        "feature": "ads"
+      },
+      "implementation": "Сопоставить правила площадки, сети, региона и возраста",
+      "manual_test": "Открыть актуальные условия конкретного формата",
+      "automated_test": "Подменить тестовый адаптер, записать callbacks, баланс, звук и причину паузы. Реальный инвентарь исключить. Контроль — Подтверждены обе стороны, при сомнении формат отключён.",
+      "expected_result": "Подтверждены обе стороны, при сомнении формат отключён",
+      "reason": "Предотвратить риск «претензия сети или потеря доверия игрока».",
+      "failure_consequences": "Претензия сети или потеря доверия игрока",
+      "source_ids": [
+        "Editor"
+      ],
+      "section": "Инженерный регламент и сценарные оценки. См. 00_Research/Research_Methodology.md",
+      "confidence": "F",
+      "effective_from": null,
+      "effective_until": null,
+      "last_verified": "2026-12-29",
+      "next_review": "2026-12-30",
+      "sdk_version": null,
+      "region": [
+        "по целевому рынку"
+      ],
+      "tags": [
+        "ALL",
+        "Реклама",
+        "Подача",
+        "ads"
+      ],
+      "related_requirements": [
+        "ALL-045",
+        "ALL-046"
+      ],
+      "revision": 1,
+      "currency_status": "verify",
+      "retest": true,
+      "history": [
+        "0.9.0 / 29.12.2026 / Editor"
+      ]
+    },
+    {
+      "id": "ALL-045",
+      "platform": "ALL",
+      "platform_name": "Общие",
+      "category": "Реклама",
+      "subcategory": "Реклама",
+      "stage": "Подача",
+      "title": "Тестовые показы",
+      "description": "Использовать тестовые ID или песочницу. Нет кликов и испытаний на коммерческом инвентаре.",
+      "requirement_type": "Критерий проекта",
+      "mandatory": true,
+      "priority": "P0",
+      "applicability": {
+        "feature": "ads"
+      },
+      "implementation": "Использовать тестовые ID или песочницу",
+      "manual_test": "Сверить конфигурацию тестового клиента",
+      "automated_test": "Подменить тестовый адаптер, записать callbacks, баланс, звук и причину паузы. Реальный инвентарь исключить. Контроль — Нет кликов и испытаний на коммерческом инвентаре.",
+      "expected_result": "Нет кликов и испытаний на коммерческом инвентаре",
+      "reason": "Предотвратить риск «претензия сети или потеря доверия игрока».",
+      "failure_consequences": "Претензия сети или потеря доверия игрока",
+      "source_ids": [
+        "Bz0",
+        "Editor"
+      ],
+      "section": "Правила участия в Рекламной сети Яндекса",
+      "confidence": "E",
+      "effective_from": null,
+      "effective_until": null,
+      "last_verified": "2026-12-29",
+      "next_review": "2027-01-12",
+      "sdk_version": null,
+      "region": [
+        "по целевому рынку"
+      ],
+      "tags": [
+        "ALL",
+        "Реклама",
+        "Подача",
+        "ads"
+      ],
+      "related_requirements": [
+        "ALL-044",
+        "ALL-046"
+      ],
+      "revision": 1,
+      "currency_status": "baseline",
+      "retest": true,
+      "history": [
+        "0.9.0 / 29.12.2026 / Bz0"
+      ]
+    },
+    {
+      "id": "ALL-046",
+      "platform": "ALL",
+      "platform_name": "Общие",
+      "category": "Реклама",
+      "subcategory": "Реклама",
+      "stage": "Подача",
+      "title": "Согласие до инициализации",
+      "description": "Загружать SDK после определения режима данных. Не инициирована запрещённая обработка.",
+      "requirement_type": "Критерий проекта",
+      "mandatory": true,
+      "priority": "P0",
+      "applicability": {
+        "feature": "ads"
+      },
+      "implementation": "Загружать SDK после определения режима данных",
+      "manual_test": "Сначала отклонить необязательные цели",
+      "automated_test": "Подменить тестовый адаптер, записать callbacks, баланс, звук и причину паузы. Реальный инвентарь исключить. Контроль — Не инициирована запрещённая обработка.",
+      "expected_result": "Не инициирована запрещённая обработка",
+      "reason": "Предотвратить риск «претензия сети или потеря доверия игрока».",
+      "failure_consequences": "Претензия сети или потеря доверия игрока",
+      "source_ids": [
+        "Editor"
+      ],
+      "section": "Инженерный регламент и сценарные оценки. См. 00_Research/Research_Methodology.md",
+      "confidence": "E",
+      "effective_from": null,
+      "effective_until": null,
+      "last_verified": "2026-12-29",
+      "next_review": "2027-01-12",
+      "sdk_version": null,
+      "region": [
+        "по целевому рынку"
+      ],
+      "tags": [
+        "ALL",
+        "Реклама",
+        "Подача",
+        "ads"
+      ],
+      "related_requirements": [
+        "ALL-044",
+        "ALL-045"
+      ],
+      "revision": 1,
+      "currency_status": "baseline",
+      "retest": true,
+      "history": [
+        "0.9.0 / 29.12.2026 / Editor"
+      ]
+    },
+    {
+      "id": "ALL-047",
+      "platform": "ALL",
+      "platform_name": "Общие",
+      "category": "Реклама",
+      "subcategory": "Реклама",
+      "stage": "Подача",
+      "title": "Нет заполнения",
+      "description": "Обработать no fill без бесконечного спиннера. Доступно продолжение без обещания награды.",
+      "requirement_type": "Критерий проекта",
+      "mandatory": true,
+      "priority": "P1",
+      "applicability": {
+        "feature": "ads"
+      },
+      "implementation": "Обработать no fill без бесконечного спиннера",
+      "manual_test": "Вернуть отсутствие объявления",
+      "automated_test": "Подменить тестовый адаптер, записать callbacks, баланс, звук и причину паузы. Реальный инвентарь исключить. Контроль — Доступно продолжение без обещания награды.",
+      "expected_result": "Доступно продолжение без обещания награды",
+      "reason": "Предотвратить риск «претензия сети или потеря доверия игрока».",
+      "failure_consequences": "Претензия сети или потеря доверия игрока",
+      "source_ids": [
+        "Editor"
+      ],
+      "section": "Инженерный регламент и сценарные оценки. См. 00_Research/Research_Methodology.md",
+      "confidence": "E",
+      "effective_from": null,
+      "effective_until": null,
+      "last_verified": "2026-12-29",
+      "next_review": "2027-01-12",
+      "sdk_version": null,
+      "region": [
+        "по целевому рынку"
+      ],
+      "tags": [
+        "ALL",
+        "Реклама",
+        "Подача",
+        "ads"
+      ],
+      "related_requirements": [
+        "ALL-044",
+        "ALL-045"
+      ],
+      "revision": 1,
+      "currency_status": "baseline",
+      "retest": true,
+      "history": [
+        "0.9.0 / 29.12.2026 / Editor"
+      ]
+    },
+    {
+      "id": "ALL-048",
+      "platform": "ALL",
+      "platform_name": "Общие",
+      "category": "Реклама",
+      "subcategory": "Реклама",
+      "stage": "Подача",
+      "title": "Ошибка показа",
+      "description": "Отменять блокировку в ошибочной ветке. Кнопки снова активны.",
+      "requirement_type": "Критерий проекта",
+      "mandatory": true,
+      "priority": "P1",
+      "applicability": {
+        "feature": "ads"
+      },
+      "implementation": "Отменять блокировку в ошибочной ветке",
+      "manual_test": "Эмулировать отказ SDK при открытии",
+      "automated_test": "Подменить тестовый адаптер, записать callbacks, баланс, звук и причину паузы. Реальный инвентарь исключить. Контроль — Кнопки снова активны.",
+      "expected_result": "Кнопки снова активны",
+      "reason": "Предотвратить риск «претензия сети или потеря доверия игрока».",
+      "failure_consequences": "Претензия сети или потеря доверия игрока",
+      "source_ids": [
+        "Editor"
+      ],
+      "section": "Инженерный регламент и сценарные оценки. См. 00_Research/Research_Methodology.md",
+      "confidence": "E",
+      "effective_from": null,
+      "effective_until": null,
+      "last_verified": "2026-12-29",
+      "next_review": "2027-01-12",
+      "sdk_version": null,
+      "region": [
+        "по целевому рынку"
+      ],
+      "tags": [
+        "ALL",
+        "Реклама",
+        "Подача",
+        "ads"
+      ],
+      "related_requirements": [
+        "ALL-044",
+        "ALL-045"
+      ],
+      "revision": 1,
+      "currency_status": "baseline",
+      "retest": true,
+      "history": [
+        "0.9.0 / 29.12.2026 / Editor"
+      ]
+    },
+    {
+      "id": "ALL-049",
+      "platform": "ALL",
+      "platform_name": "Общие",
+      "category": "Реклама",
+      "subcategory": "Реклама",
+      "stage": "Подача",
+      "title": "Двойной тап",
+      "description": "Ввести одну активную попытку показа. Отправлен только один запрос.",
+      "requirement_type": "Критерий проекта",
+      "mandatory": true,
+      "priority": "P1",
+      "applicability": {
+        "feature": "ads"
+      },
+      "implementation": "Ввести одну активную попытку показа",
+      "manual_test": "Дважды нажать на предложение",
+      "automated_test": "Подменить тестовый адаптер, записать callbacks, баланс, звук и причину паузы. Реальный инвентарь исключить. Контроль — Отправлен только один запрос.",
+      "expected_result": "Отправлен только один запрос",
+      "reason": "Предотвратить риск «претензия сети или потеря доверия игрока».",
+      "failure_consequences": "Претензия сети или потеря доверия игрока",
+      "source_ids": [
+        "Editor"
+      ],
+      "section": "Инженерный регламент и сценарные оценки. См. 00_Research/Research_Methodology.md",
+      "confidence": "E",
+      "effective_from": null,
+      "effective_until": null,
+      "last_verified": "2026-12-29",
+      "next_review": "2027-01-12",
+      "sdk_version": null,
+      "region": [
+        "по целевому рынку"
+      ],
+      "tags": [
+        "ALL",
+        "Реклама",
+        "Подача",
+        "ads"
+      ],
+      "related_requirements": [
+        "ALL-044",
+        "ALL-045"
+      ],
+      "revision": 1,
+      "currency_status": "baseline",
+      "retest": true,
+      "history": [
+        "0.9.0 / 29.12.2026 / Editor"
+      ]
+    },
+    {
+      "id": "ALL-050",
+      "platform": "ALL",
+      "platform_name": "Общие",
+      "category": "Реклама",
+      "subcategory": "Реклама",
+      "stage": "Подача",
+      "title": "Остановка симуляции",
+      "description": "Добавить причину ad до открытия. Положение объектов не меняется.",
+      "requirement_type": "Критерий проекта",
+      "mandatory": true,
+      "priority": "P0",
+      "applicability": {
+        "feature": "ads"
+      },
+      "implementation": "Добавить причину ad до открытия",
+      "manual_test": "Показать полноэкранное объявление",
+      "automated_test": "Подменить тестовый адаптер, записать callbacks, баланс, звук и причину паузы. Реальный инвентарь исключить. Контроль — Положение объектов не меняется.",
+      "expected_result": "Положение объектов не меняется",
+      "reason": "Предотвратить риск «претензия сети или потеря доверия игрока».",
+      "failure_consequences": "Претензия сети или потеря доверия игрока",
+      "source_ids": [
+        "Ya0",
+        "Editor"
+      ],
+      "section": "Реклама | Руководство разработчика",
+      "confidence": "E",
+      "effective_from": null,
+      "effective_until": null,
+      "last_verified": "2026-12-29",
+      "next_review": "2027-01-12",
+      "sdk_version": null,
+      "region": [
+        "по целевому рынку"
+      ],
+      "tags": [
+        "ALL",
+        "Реклама",
+        "Подача",
+        "ads"
+      ],
+      "related_requirements": [
+        "ALL-044",
+        "ALL-045"
+      ],
+      "revision": 1,
+      "currency_status": "baseline",
+      "retest": true,
+      "history": [
+        "0.9.0 / 29.12.2026 / Ya0"
+      ]
+    },
+    {
+      "id": "ALL-051",
+      "platform": "ALL",
+      "platform_name": "Общие",
+      "category": "Реклама",
+      "subcategory": "Реклама",
+      "stage": "Подача",
+      "title": "Остановка музыки",
+      "description": "Заглушить игровой микшер на время показа. Игровая музыка не слышна.",
+      "requirement_type": "Критерий проекта",
+      "mandatory": true,
+      "priority": "P0",
+      "applicability": {
+        "feature": "ads"
+      },
+      "implementation": "Заглушить игровой микшер на время показа",
+      "manual_test": "Открыть тестовое видео при включённом звуке",
+      "automated_test": "Подменить тестовый адаптер, записать callbacks, баланс, звук и причину паузы. Реальный инвентарь исключить. Контроль — Игровая музыка не слышна.",
+      "expected_result": "Игровая музыка не слышна",
+      "reason": "Предотвратить риск «претензия сети или потеря доверия игрока».",
+      "failure_consequences": "Претензия сети или потеря доверия игрока",
+      "source_ids": [
+        "Ya0",
+        "Editor"
+      ],
+      "section": "Реклама | Руководство разработчика",
+      "confidence": "E",
+      "effective_from": null,
+      "effective_until": null,
+      "last_verified": "2026-12-29",
+      "next_review": "2027-01-12",
+      "sdk_version": null,
+      "region": [
+        "по целевому рынку"
+      ],
+      "tags": [
+        "ALL",
+        "Реклама",
+        "Подача",
+        "ads"
+      ],
+      "related_requirements": [
+        "ALL-044",
+        "ALL-045"
+      ],
+      "revision": 1,
+      "currency_status": "baseline",
+      "retest": true,
+      "history": [
+        "0.9.0 / 29.12.2026 / Ya0"
+      ]
+    },
+    {
+      "id": "ALL-052",
+      "platform": "ALL",
+      "platform_name": "Общие",
+      "category": "Реклама",
+      "subcategory": "Реклама",
+      "stage": "Подача",
+      "title": "Местный таймер",
+      "description": "Остановить игровые часы на время видео. Оставшееся время одинаково.",
+      "requirement_type": "Критерий проекта",
+      "mandatory": true,
+      "priority": "P1",
+      "applicability": {
+        "feature": "ads"
+      },
+      "implementation": "Остановить игровые часы на время видео",
+      "manual_test": "Снять значения до и после без сетевого раунда",
+      "automated_test": "Подменить тестовый адаптер, записать callbacks, баланс, звук и причину паузы. Реальный инвентарь исключить. Контроль — Оставшееся время одинаково.",
+      "expected_result": "Оставшееся время одинаково",
+      "reason": "Предотвратить риск «претензия сети или потеря доверия игрока».",
+      "failure_consequences": "Претензия сети или потеря доверия игрока",
+      "source_ids": [
+        "Editor"
+      ],
+      "section": "Инженерный регламент и сценарные оценки. См. 00_Research/Research_Methodology.md",
+      "confidence": "E",
+      "effective_from": null,
+      "effective_until": null,
+      "last_verified": "2026-12-29",
+      "next_review": "2027-01-12",
+      "sdk_version": null,
+      "region": [
+        "по целевому рынку"
+      ],
+      "tags": [
+        "ALL",
+        "Реклама",
+        "Подача",
+        "ads"
+      ],
+      "related_requirements": [
+        "ALL-044",
+        "ALL-045"
+      ],
+      "revision": 1,
+      "currency_status": "baseline",
+      "retest": true,
+      "history": [
+        "0.9.0 / 29.12.2026 / Editor"
+      ]
+    },
+    {
+      "id": "ALL-053",
+      "platform": "ALL",
+      "platform_name": "Общие",
+      "category": "Реклама",
+      "subcategory": "Реклама",
+      "stage": "Подача",
+      "title": "Перекрытие фоном",
+      "description": "Снимать только причину ad. Управление возвращается лишь после выхода из фона.",
+      "requirement_type": "Критерий проекта",
+      "mandatory": true,
+      "priority": "P1",
+      "applicability": {
+        "feature": "ads"
+      },
+      "implementation": "Снимать только причину ad",
+      "manual_test": "Закрыть объявление в скрытой вкладке",
+      "automated_test": "Подменить тестовый адаптер, записать callbacks, баланс, звук и причину паузы. Реальный инвентарь исключить. Контроль — Управление возвращается лишь после выхода из фона.",
+      "expected_result": "Управление возвращается лишь после выхода из фона",
+      "reason": "Предотвратить риск «претензия сети или потеря доверия игрока».",
+      "failure_consequences": "Претензия сети или потеря доверия игрока",
+      "source_ids": [
+        "Editor"
+      ],
+      "section": "Инженерный регламент и сценарные оценки. См. 00_Research/Research_Methodology.md",
+      "confidence": "E",
+      "effective_from": null,
+      "effective_until": null,
+      "last_verified": "2026-12-29",
+      "next_review": "2027-01-12",
+      "sdk_version": null,
+      "region": [
+        "по целевому рынку"
+      ],
+      "tags": [
+        "ALL",
+        "Реклама",
+        "Подача",
+        "ads"
+      ],
+      "related_requirements": [
+        "ALL-044",
+        "ALL-045"
+      ],
+      "revision": 1,
+      "currency_status": "baseline",
+      "retest": true,
+      "history": [
+        "0.9.0 / 29.12.2026 / Editor"
+      ]
+    },
+    {
+      "id": "ALL-054",
+      "platform": "ALL",
+      "platform_name": "Общие",
+      "category": "Реклама",
+      "subcategory": "Реклама",
+      "stage": "Подача",
+      "title": "Прерывание ролика",
+      "description": "Отделить факт закрытия от подтверждения награды. Баланс не изменился.",
+      "requirement_type": "Критерий проекта",
+      "mandatory": true,
+      "priority": "P0",
+      "applicability": {
+        "feature": "ads"
+      },
+      "implementation": "Отделить факт закрытия от подтверждения награды",
+      "manual_test": "Остановить ролик до события награды",
+      "automated_test": "Подменить тестовый адаптер, записать callbacks, баланс, звук и причину паузы. Реальный инвентарь исключить. Контроль — Баланс не изменился.",
+      "expected_result": "Баланс не изменился",
+      "reason": "Предотвратить риск «претензия сети или потеря доверия игрока».",
+      "failure_consequences": "Претензия сети или потеря доверия игрока",
+      "source_ids": [
+        "Ya0",
+        "Editor"
+      ],
+      "section": "Реклама | Руководство разработчика",
+      "confidence": "E",
+      "effective_from": null,
+      "effective_until": null,
+      "last_verified": "2026-12-29",
+      "next_review": "2027-01-12",
+      "sdk_version": null,
+      "region": [
+        "по целевому рынку"
+      ],
+      "tags": [
+        "ALL",
+        "Реклама",
+        "Подача",
+        "ads"
+      ],
+      "related_requirements": [
+        "ALL-044",
+        "ALL-045"
+      ],
+      "revision": 1,
+      "currency_status": "baseline",
+      "retest": true,
+      "history": [
+        "0.9.0 / 29.12.2026 / Ya0"
+      ]
+    },
+    {
+      "id": "ALL-055",
+      "platform": "ALL",
+      "platform_name": "Общие",
+      "category": "Реклама",
+      "subcategory": "Реклама",
+      "stage": "Подача",
+      "title": "Повтор подтверждения",
+      "description": "Хранить завершённый идентификатор попытки. Начислена одна награда.",
+      "requirement_type": "Критерий проекта",
+      "mandatory": true,
+      "priority": "P0",
+      "applicability": {
+        "feature": "ads"
+      },
+      "implementation": "Хранить завершённый идентификатор попытки",
+      "manual_test": "Повторить одно подтверждение дважды",
+      "automated_test": "Подменить тестовый адаптер, записать callbacks, баланс, звук и причину паузы. Реальный инвентарь исключить. Контроль — Начислена одна награда.",
+      "expected_result": "Начислена одна награда",
+      "reason": "Предотвратить риск «претензия сети или потеря доверия игрока».",
+      "failure_consequences": "Претензия сети или потеря доверия игрока",
+      "source_ids": [
+        "Editor"
+      ],
+      "section": "Инженерный регламент и сценарные оценки. См. 00_Research/Research_Methodology.md",
+      "confidence": "E",
+      "effective_from": null,
+      "effective_until": null,
+      "last_verified": "2026-12-29",
+      "next_review": "2027-01-12",
+      "sdk_version": null,
+      "region": [
+        "по целевому рынку"
+      ],
+      "tags": [
+        "ALL",
+        "Реклама",
+        "Подача",
+        "ads"
+      ],
+      "related_requirements": [
+        "ALL-044",
+        "ALL-045"
+      ],
+      "revision": 1,
+      "currency_status": "baseline",
+      "retest": true,
+      "history": [
+        "0.9.0 / 29.12.2026 / Editor"
+      ]
+    },
+    {
+      "id": "ALL-056",
+      "platform": "ALL",
+      "platform_name": "Общие",
+      "category": "Реклама",
+      "subcategory": "Реклама",
+      "stage": "Подача",
+      "title": "Позднее событие",
+      "description": "Связать ожидание с ID конкретного показа. Вторая попытка не получает чужой бонус.",
+      "requirement_type": "Критерий проекта",
+      "mandatory": true,
+      "priority": "P1",
+      "applicability": {
+        "feature": "ads"
+      },
+      "implementation": "Связать ожидание с ID конкретного показа",
+      "manual_test": "В стенде вернуть разрешённое SDK позднее подтверждение первого ролика после начала второго",
+      "automated_test": "Подменить тестовый адаптер, записать callbacks, баланс, звук и причину паузы. Реальный инвентарь исключить. Контроль — Вторая попытка не получает чужой бонус.",
+      "expected_result": "Вторая попытка не получает чужой бонус",
+      "reason": "Предотвратить риск «претензия сети или потеря доверия игрока».",
+      "failure_consequences": "Претензия сети или потеря доверия игрока",
+      "source_ids": [
+        "Editor"
+      ],
+      "section": "Инженерный регламент и сценарные оценки. См. 00_Research/Research_Methodology.md",
+      "confidence": "E",
+      "effective_from": null,
+      "effective_until": null,
+      "last_verified": "2026-12-29",
+      "next_review": "2027-01-12",
+      "sdk_version": null,
+      "region": [
+        "по целевому рынку"
+      ],
+      "tags": [
+        "ALL",
+        "Реклама",
+        "Подача",
+        "ads"
+      ],
+      "related_requirements": [
+        "ALL-044",
+        "ALL-045"
+      ],
+      "revision": 1,
+      "currency_status": "baseline",
+      "retest": true,
+      "history": [
+        "0.9.0 / 29.12.2026 / Editor"
+      ]
+    },
+    {
+      "id": "ALL-057",
+      "platform": "ALL",
+      "platform_name": "Общие",
+      "category": "Реклама",
+      "subcategory": "Реклама",
+      "stage": "Подача",
+      "title": "Расположение баннера",
+      "description": "Резервировать высоту до первого кадра. Нет перекрытий и непреднамеренных кликов.",
+      "requirement_type": "Критерий проекта",
+      "mandatory": true,
+      "priority": "P1",
+      "applicability": {
+        "feature": "ads"
+      },
+      "implementation": "Резервировать высоту до первого кадра",
+      "manual_test": "Изменить ориентацию с открытым баннером",
+      "automated_test": "Подменить тестовый адаптер, записать callbacks, баланс, звук и причину паузы. Реальный инвентарь исключить. Контроль — Нет перекрытий и непреднамеренных кликов.",
+      "expected_result": "Нет перекрытий и непреднамеренных кликов",
+      "reason": "Предотвратить риск «претензия сети или потеря доверия игрока».",
+      "failure_consequences": "Претензия сети или потеря доверия игрока",
+      "source_ids": [
+        "Editor"
+      ],
+      "section": "Инженерный регламент и сценарные оценки. См. 00_Research/Research_Methodology.md",
+      "confidence": "E",
+      "effective_from": null,
+      "effective_until": null,
+      "last_verified": "2026-12-29",
+      "next_review": "2027-01-12",
+      "sdk_version": null,
+      "region": [
+        "по целевому рынку"
+      ],
+      "tags": [
+        "ALL",
+        "Реклама",
+        "Подача",
+        "ads"
+      ],
+      "related_requirements": [
+        "ALL-044",
+        "ALL-045"
+      ],
+      "revision": 1,
+      "currency_status": "baseline",
+      "retest": true,
+      "history": [
+        "0.9.0 / 29.12.2026 / Editor"
+      ]
+    },
+    {
+      "id": "ALL-058",
+      "platform": "ALL",
+      "platform_name": "Общие",
+      "category": "Магазин",
+      "subcategory": "Покупки",
+      "stage": "Подача",
+      "title": "Платёжный маршрут",
+      "description": "Утвердить провайдера для страны и вида товара. Недопустимая кнопка отсутствует.",
+      "requirement_type": "Уточнить",
+      "mandatory": true,
+      "priority": "P0",
+      "applicability": {
+        "feature": "pay"
+      },
+      "implementation": "Утвердить провайдера для страны и вида товара",
+      "manual_test": "Сравнить витрину и политику по региону",
+      "automated_test": "В стенде воспроизвести событие провайдера, сверить ledger и entitlement до и после. Контроль — Недопустимая кнопка отсутствует.",
+      "expected_result": "Недопустимая кнопка отсутствует",
+      "reason": "Предотвратить риск «ошибочная выдача или нарушение условий оплаты».",
+      "failure_consequences": "Ошибочная выдача или нарушение условий оплаты",
+      "source_ids": [
+        "Editor"
+      ],
+      "section": "Инженерный регламент и сценарные оценки. См. 00_Research/Research_Methodology.md",
+      "confidence": "F",
+      "effective_from": null,
+      "effective_until": null,
+      "last_verified": "2026-12-29",
+      "next_review": "2026-12-30",
+      "sdk_version": null,
+      "region": [
+        "по целевому рынку"
+      ],
+      "tags": [
+        "ALL",
+        "Магазин",
+        "Подача",
+        "pay"
+      ],
+      "related_requirements": [
+        "ALL-059",
+        "ALL-060"
+      ],
+      "revision": 1,
+      "currency_status": "verify",
+      "retest": true,
+      "history": [
+        "0.9.0 / 29.12.2026 / Editor"
+      ]
+    },
+    {
+      "id": "ALL-059",
+      "platform": "ALL",
+      "platform_name": "Общие",
+      "category": "Магазин",
+      "subcategory": "Покупки",
+      "stage": "Подача",
+      "title": "Загрузка каталога",
+      "description": "Использовать локализованную цену провайдера. Исчезла возможность купить отсутствующий SKU.",
+      "requirement_type": "Критерий проекта",
+      "mandatory": true,
+      "priority": "P0",
+      "applicability": {
+        "feature": "pay"
+      },
+      "implementation": "Использовать локализованную цену провайдера",
+      "manual_test": "Временно убрать товар из тестового каталога",
+      "automated_test": "В стенде воспроизвести событие провайдера, сверить ledger и entitlement до и после. Контроль — Исчезла возможность купить отсутствующий SKU.",
+      "expected_result": "Исчезла возможность купить отсутствующий SKU",
+      "reason": "Предотвратить риск «ошибочная выдача или нарушение условий оплаты».",
+      "failure_consequences": "Ошибочная выдача или нарушение условий оплаты",
+      "source_ids": [
+        "Editor"
+      ],
+      "section": "Инженерный регламент и сценарные оценки. См. 00_Research/Research_Methodology.md",
+      "confidence": "E",
+      "effective_from": null,
+      "effective_until": null,
+      "last_verified": "2026-12-29",
+      "next_review": "2027-01-12",
+      "sdk_version": null,
+      "region": [
+        "по целевому рынку"
+      ],
+      "tags": [
+        "ALL",
+        "Магазин",
+        "Подача",
+        "pay"
+      ],
+      "related_requirements": [
+        "ALL-058",
+        "ALL-060"
+      ],
+      "revision": 1,
+      "currency_status": "baseline",
+      "retest": true,
+      "history": [
+        "0.9.0 / 29.12.2026 / Editor"
+      ]
+    },
+    {
+      "id": "ALL-060",
+      "platform": "ALL",
+      "platform_name": "Общие",
+      "category": "Магазин",
+      "subcategory": "Покупки",
+      "stage": "Подача",
+      "title": "Отказ покупателя",
+      "description": "Разделить отмену и оплату. Ничего не начислено.",
+      "requirement_type": "Критерий проекта",
+      "mandatory": true,
+      "priority": "P0",
+      "applicability": {
+        "feature": "pay"
+      },
+      "implementation": "Разделить отмену и оплату",
+      "manual_test": "Закрыть системное окно до оплаты",
+      "automated_test": "В стенде воспроизвести событие провайдера, сверить ledger и entitlement до и после. Контроль — Ничего не начислено.",
+      "expected_result": "Ничего не начислено",
+      "reason": "Предотвратить риск «ошибочная выдача или нарушение условий оплаты».",
+      "failure_consequences": "Ошибочная выдача или нарушение условий оплаты",
+      "source_ids": [
+        "Editor"
+      ],
+      "section": "Инженерный регламент и сценарные оценки. См. 00_Research/Research_Methodology.md",
+      "confidence": "E",
+      "effective_from": null,
+      "effective_until": null,
+      "last_verified": "2026-12-29",
+      "next_review": "2027-01-12",
+      "sdk_version": null,
+      "region": [
+        "по целевому рынку"
+      ],
+      "tags": [
+        "ALL",
+        "Магазин",
+        "Подача",
+        "pay"
+      ],
+      "related_requirements": [
+        "ALL-058",
+        "ALL-059"
+      ],
+      "revision": 1,
+      "currency_status": "baseline",
+      "retest": true,
+      "history": [
+        "0.9.0 / 29.12.2026 / Editor"
+      ]
+    },
+    {
+      "id": "ALL-061",
+      "platform": "ALL",
+      "platform_name": "Общие",
+      "category": "Магазин",
+      "subcategory": "Покупки",
+      "stage": "Подача",
+      "title": "Отложенный платёж",
+      "description": "Удерживать заказ в ожидании до финального подтверждения. Доступ к товару закрыт.",
+      "requirement_type": "Критерий проекта",
+      "mandatory": true,
+      "priority": "P0",
+      "applicability": {
+        "feature": "pay"
+      },
+      "implementation": "Удерживать заказ в ожидании до финального подтверждения",
+      "manual_test": "Вернуть незавершённый статус",
+      "automated_test": "В стенде воспроизвести событие провайдера, сверить ledger и entitlement до и после. Контроль — Доступ к товару закрыт.",
+      "expected_result": "Доступ к товару закрыт",
+      "reason": "Предотвратить риск «ошибочная выдача или нарушение условий оплаты».",
+      "failure_consequences": "Ошибочная выдача или нарушение условий оплаты",
+      "source_ids": [
+        "Editor"
+      ],
+      "section": "Инженерный регламент и сценарные оценки. См. 00_Research/Research_Methodology.md",
+      "confidence": "E",
+      "effective_from": null,
+      "effective_until": null,
+      "last_verified": "2026-12-29",
+      "next_review": "2027-01-12",
+      "sdk_version": null,
+      "region": [
+        "по целевому рынку"
+      ],
+      "tags": [
+        "ALL",
+        "Магазин",
+        "Подача",
+        "pay"
+      ],
+      "related_requirements": [
+        "ALL-058",
+        "ALL-059"
+      ],
+      "revision": 1,
+      "currency_status": "baseline",
+      "retest": true,
+      "history": [
+        "0.9.0 / 29.12.2026 / Editor"
+      ]
+    },
+    {
+      "id": "ALL-062",
+      "platform": "ALL",
+      "platform_name": "Общие",
+      "category": "Магазин",
+      "subcategory": "Покупки",
+      "stage": "Подача",
+      "title": "Подтверждение операции",
+      "description": "Проверить у провайдера проект, товар и привязку игрока. Только совпавшая оплаченная операция создаёт право.",
+      "requirement_type": "Критерий проекта",
+      "mandatory": true,
+      "priority": "P0",
+      "applicability": {
+        "feature": "pay"
+      },
+      "implementation": "Проверить у провайдера проект, товар и привязку игрока",
+      "manual_test": "Сопоставить тестовую квитанцию с записью заказа",
+      "automated_test": "В стенде воспроизвести событие провайдера, сверить ledger и entitlement до и после. Контроль — Только совпавшая оплаченная операция создаёт право.",
+      "expected_result": "Только совпавшая оплаченная операция создаёт право",
+      "reason": "Предотвратить риск «ошибочная выдача или нарушение условий оплаты».",
+      "failure_consequences": "Ошибочная выдача или нарушение условий оплаты",
+      "source_ids": [
+        "Iz0",
+        "Editor"
+      ],
+      "section": "Fight fraud and abuse  |  Play Billing  |  Android Developers",
+      "confidence": "E",
+      "effective_from": null,
+      "effective_until": null,
+      "last_verified": "2026-12-29",
+      "next_review": "2027-01-12",
+      "sdk_version": null,
+      "region": [
+        "по целевому рынку"
+      ],
+      "tags": [
+        "ALL",
+        "Магазин",
+        "Подача",
+        "pay"
+      ],
+      "related_requirements": [
+        "ALL-058",
+        "ALL-059"
+      ],
+      "revision": 1,
+      "currency_status": "baseline",
+      "retest": true,
+      "history": [
+        "0.9.0 / 29.12.2026 / Iz0"
+      ]
+    },
+    {
+      "id": "ALL-063",
+      "platform": "ALL",
+      "platform_name": "Общие",
+      "category": "Магазин",
+      "subcategory": "Покупки",
+      "stage": "Подача",
+      "title": "Повтор выдачи",
+      "description": "Записывать начисление с уникальным ключом операции. Одна операция в журнале, одно изменение баланса.",
+      "requirement_type": "Критерий проекта",
+      "mandatory": true,
+      "priority": "P0",
+      "applicability": {
+        "feature": "pay"
+      },
+      "implementation": "Записывать начисление с уникальным ключом операции",
+      "manual_test": "Воспроизвести одно уведомление два раза",
+      "automated_test": "В стенде воспроизвести событие провайдера, сверить ledger и entitlement до и после. Контроль — Одна операция в журнале, одно изменение баланса.",
+      "expected_result": "Одна операция в журнале, одно изменение баланса",
+      "reason": "Предотвратить риск «ошибочная выдача или нарушение условий оплаты».",
+      "failure_consequences": "Ошибочная выдача или нарушение условий оплаты",
+      "source_ids": [
+        "Editor"
+      ],
+      "section": "Инженерный регламент и сценарные оценки. См. 00_Research/Research_Methodology.md",
+      "confidence": "E",
+      "effective_from": null,
+      "effective_until": null,
+      "last_verified": "2026-12-29",
+      "next_review": "2027-01-12",
+      "sdk_version": null,
+      "region": [
+        "по целевому рынку"
+      ],
+      "tags": [
+        "ALL",
+        "Магазин",
+        "Подача",
+        "pay"
+      ],
+      "related_requirements": [
+        "ALL-058",
+        "ALL-059"
+      ],
+      "revision": 1,
+      "currency_status": "baseline",
+      "retest": true,
+      "history": [
+        "0.9.0 / 29.12.2026 / Editor"
+      ]
+    },
+    {
+      "id": "ALL-064",
+      "platform": "ALL",
+      "platform_name": "Общие",
+      "category": "Магазин",
+      "subcategory": "Покупки",
+      "stage": "Подача",
+      "title": "Сбой после списания",
+      "description": "Запрашивать незавершённые заказы при запуске. При следующем входе начислена одна покупка.",
+      "requirement_type": "Критерий проекта",
+      "mandatory": true,
+      "priority": "P0",
+      "applicability": {
+        "feature": "pay"
+      },
+      "implementation": "Запрашивать незавершённые заказы при запуске",
+      "manual_test": "Прервать клиент после оплаты до выдачи",
+      "automated_test": "В стенде воспроизвести событие провайдера, сверить ledger и entitlement до и после. Контроль — При следующем входе начислена одна покупка.",
+      "expected_result": "При следующем входе начислена одна покупка",
+      "reason": "Предотвратить риск «ошибочная выдача или нарушение условий оплаты».",
+      "failure_consequences": "Ошибочная выдача или нарушение условий оплаты",
+      "source_ids": [
+        "Editor"
+      ],
+      "section": "Инженерный регламент и сценарные оценки. См. 00_Research/Research_Methodology.md",
+      "confidence": "E",
+      "effective_from": null,
+      "effective_until": null,
+      "last_verified": "2026-12-29",
+      "next_review": "2027-01-12",
+      "sdk_version": null,
+      "region": [
+        "по целевому рынку"
+      ],
+      "tags": [
+        "ALL",
+        "Магазин",
+        "Подача",
+        "pay"
+      ],
+      "related_requirements": [
+        "ALL-058",
+        "ALL-059"
+      ],
+      "revision": 1,
+      "currency_status": "baseline",
+      "retest": true,
+      "history": [
+        "0.9.0 / 29.12.2026 / Editor"
+      ]
+    },
+    {
+      "id": "ALL-065",
+      "platform": "ALL",
+      "platform_name": "Общие",
+      "category": "Магазин",
+      "subcategory": "Покупки",
+      "stage": "Подача",
+      "title": "Постоянное право",
+      "description": "Восстановить товар с учётом типа покупки. Постоянное право возвращено без повторной оплаты.",
+      "requirement_type": "Критерий проекта",
+      "mandatory": true,
+      "priority": "P0",
+      "applicability": {
+        "feature": "pay"
+      },
+      "implementation": "Восстановить товар с учётом типа покупки",
+      "manual_test": "Переустановить и войти с прежним аккаунтом",
+      "automated_test": "В стенде воспроизвести событие провайдера, сверить ledger и entitlement до и после. Контроль — Постоянное право возвращено без повторной оплаты.",
+      "expected_result": "Постоянное право возвращено без повторной оплаты",
+      "reason": "Предотвратить риск «ошибочная выдача или нарушение условий оплаты».",
+      "failure_consequences": "Ошибочная выдача или нарушение условий оплаты",
+      "source_ids": [
+        "Editor"
+      ],
+      "section": "Инженерный регламент и сценарные оценки. См. 00_Research/Research_Methodology.md",
+      "confidence": "E",
+      "effective_from": null,
+      "effective_until": null,
+      "last_verified": "2026-12-29",
+      "next_review": "2027-01-12",
+      "sdk_version": null,
+      "region": [
+        "по целевому рынку"
+      ],
+      "tags": [
+        "ALL",
+        "Магазин",
+        "Подача",
+        "pay"
+      ],
+      "related_requirements": [
+        "ALL-058",
+        "ALL-059"
+      ],
+      "revision": 1,
+      "currency_status": "baseline",
+      "retest": true,
+      "history": [
+        "0.9.0 / 29.12.2026 / Editor"
+      ]
+    },
+    {
+      "id": "ALL-066",
+      "platform": "ALL",
+      "platform_name": "Общие",
+      "category": "Магазин",
+      "subcategory": "Покупки",
+      "stage": "Подача",
+      "title": "Возврат",
+      "description": "Записать компенсирующую операцию. Право пересчитано по условиям и результат отражён в поддержке.",
+      "requirement_type": "Критерий проекта",
+      "mandatory": true,
+      "priority": "P1",
+      "applicability": {
+        "feature": "pay"
+      },
+      "implementation": "Записать компенсирующую операцию",
+      "manual_test": "Получить тестовое событие возврата",
+      "automated_test": "В стенде воспроизвести событие провайдера, сверить ledger и entitlement до и после. Контроль — Право пересчитано по условиям и результат отражён в поддержке.",
+      "expected_result": "Право пересчитано по условиям и результат отражён в поддержке",
+      "reason": "Предотвратить риск «ошибочная выдача или нарушение условий оплаты».",
+      "failure_consequences": "Ошибочная выдача или нарушение условий оплаты",
+      "source_ids": [
+        "Editor"
+      ],
+      "section": "Инженерный регламент и сценарные оценки. См. 00_Research/Research_Methodology.md",
+      "confidence": "E",
+      "effective_from": null,
+      "effective_until": null,
+      "last_verified": "2026-12-29",
+      "next_review": "2027-01-12",
+      "sdk_version": null,
+      "region": [
+        "по целевому рынку"
+      ],
+      "tags": [
+        "ALL",
+        "Магазин",
+        "Подача",
+        "pay"
+      ],
+      "related_requirements": [
+        "ALL-058",
+        "ALL-059"
+      ],
+      "revision": 1,
+      "currency_status": "baseline",
+      "retest": true,
+      "history": [
+        "0.9.0 / 29.12.2026 / Editor"
+      ]
+    },
+    {
+      "id": "ALL-067",
+      "platform": "ALL",
+      "platform_name": "Общие",
+      "category": "Магазин",
+      "subcategory": "Подписки",
+      "stage": "Подача",
+      "title": "Отмена продления",
+      "description": "Разделить дату окончания доступа и автообновление. Оплаченный период не пропадает досрочно.",
+      "requirement_type": "Критерий проекта",
+      "mandatory": true,
+      "priority": "P0",
+      "applicability": {
+        "feature": "sub"
+      },
+      "implementation": "Разделить дату окончания доступа и автообновление",
+      "manual_test": "Отключить продление на активном периоде",
+      "automated_test": "В стенде воспроизвести событие провайдера, сверить ledger и entitlement до и после. Контроль — Оплаченный период не пропадает досрочно.",
+      "expected_result": "Оплаченный период не пропадает досрочно",
+      "reason": "Предотвратить риск «ошибочная выдача или нарушение условий оплаты».",
+      "failure_consequences": "Ошибочная выдача или нарушение условий оплаты",
+      "source_ids": [
+        "Editor"
+      ],
+      "section": "Инженерный регламент и сценарные оценки. См. 00_Research/Research_Methodology.md",
+      "confidence": "E",
+      "effective_from": null,
+      "effective_until": null,
+      "last_verified": "2026-12-29",
+      "next_review": "2027-01-12",
+      "sdk_version": null,
+      "region": [
+        "по целевому рынку"
+      ],
+      "tags": [
+        "ALL",
+        "Магазин",
+        "Подача",
+        "sub"
+      ],
+      "related_requirements": [
+        "ALL-068",
+        "ALL-069"
+      ],
+      "revision": 1,
+      "currency_status": "baseline",
+      "retest": true,
+      "history": [
+        "0.9.0 / 29.12.2026 / Editor"
+      ]
+    },
+    {
+      "id": "ALL-068",
+      "platform": "ALL",
+      "platform_name": "Общие",
+      "category": "Магазин",
+      "subcategory": "Подписки",
+      "stage": "Подача",
+      "title": "Окончание периода",
+      "description": "Сверять статус и льготный период у провайдера. Льготный статус не продлён ошибочно.",
+      "requirement_type": "Критерий проекта",
+      "mandatory": true,
+      "priority": "P0",
+      "applicability": {
+        "feature": "sub"
+      },
+      "implementation": "Сверять статус и льготный период у провайдера",
+      "manual_test": "Смоделировать окончательное истечение",
+      "automated_test": "В стенде воспроизвести событие провайдера, сверить ledger и entitlement до и после. Контроль — Льготный статус не продлён ошибочно.",
+      "expected_result": "Льготный статус не продлён ошибочно",
+      "reason": "Предотвратить риск «ошибочная выдача или нарушение условий оплаты».",
+      "failure_consequences": "Ошибочная выдача или нарушение условий оплаты",
+      "source_ids": [
+        "Editor"
+      ],
+      "section": "Инженерный регламент и сценарные оценки. См. 00_Research/Research_Methodology.md",
+      "confidence": "E",
+      "effective_from": null,
+      "effective_until": null,
+      "last_verified": "2026-12-29",
+      "next_review": "2027-01-12",
+      "sdk_version": null,
+      "region": [
+        "по целевому рынку"
+      ],
+      "tags": [
+        "ALL",
+        "Магазин",
+        "Подача",
+        "sub"
+      ],
+      "related_requirements": [
+        "ALL-067",
+        "ALL-069"
+      ],
+      "revision": 1,
+      "currency_status": "baseline",
+      "retest": true,
+      "history": [
+        "0.9.0 / 29.12.2026 / Editor"
+      ]
+    },
+    {
+      "id": "ALL-069",
+      "platform": "ALL",
+      "platform_name": "Общие",
+      "category": "Магазин",
+      "subcategory": "Подписки",
+      "stage": "Подача",
+      "title": "События не по порядку",
+      "description": "Обновлять по актуальному состоянию провайдера. Новое право сохранено.",
+      "requirement_type": "Критерий проекта",
+      "mandatory": true,
+      "priority": "P1",
+      "applicability": {
+        "feature": "sub"
+      },
+      "implementation": "Обновлять по актуальному состоянию провайдера",
+      "manual_test": "Получить старую отмену после нового продления",
+      "automated_test": "В стенде воспроизвести событие провайдера, сверить ledger и entitlement до и после. Контроль — Новое право сохранено.",
+      "expected_result": "Новое право сохранено",
+      "reason": "Предотвратить риск «ошибочная выдача или нарушение условий оплаты».",
+      "failure_consequences": "Ошибочная выдача или нарушение условий оплаты",
+      "source_ids": [
+        "Editor"
+      ],
+      "section": "Инженерный регламент и сценарные оценки. См. 00_Research/Research_Methodology.md",
+      "confidence": "E",
+      "effective_from": null,
+      "effective_until": null,
+      "last_verified": "2026-12-29",
+      "next_review": "2027-01-12",
+      "sdk_version": null,
+      "region": [
+        "по целевому рынку"
+      ],
+      "tags": [
+        "ALL",
+        "Магазин",
+        "Подача",
+        "sub"
+      ],
+      "related_requirements": [
+        "ALL-067",
+        "ALL-068"
+      ],
+      "revision": 1,
+      "currency_status": "baseline",
+      "retest": true,
+      "history": [
+        "0.9.0 / 29.12.2026 / Editor"
+      ]
+    },
+    {
+      "id": "ALL-070",
+      "platform": "ALL",
+      "platform_name": "Общие",
+      "category": "Карточка",
+      "subcategory": "Всегда",
+      "stage": "Подача",
+      "title": "Честная демонстрация",
+      "description": "Снимать релизную сборку без макетов. Механики присутствуют в этой версии.",
+      "requirement_type": "Критерий проекта",
+      "mandatory": true,
+      "priority": "P1",
+      "applicability": {
+        "feature": "-"
+      },
+      "implementation": "Снимать релизную сборку без макетов",
+      "manual_test": "Повторить действия со всех ключевых кадров",
+      "automated_test": "Проверить размеры, MIME и перечень локалей, смысл подтвердить вручную. Контроль — Механики присутствуют в этой версии.",
+      "expected_result": "Механики присутствуют в этой версии",
+      "reason": "Предотвратить риск «возврат материалов на доработку».",
+      "failure_consequences": "Возврат материалов на доработку",
+      "source_ids": [
+        "Editor"
+      ],
+      "section": "Инженерный регламент и сценарные оценки. См. 00_Research/Research_Methodology.md",
+      "confidence": "E",
+      "effective_from": null,
+      "effective_until": null,
+      "last_verified": "2026-12-29",
+      "next_review": "2027-01-12",
+      "sdk_version": null,
+      "region": [
+        "по целевому рынку"
+      ],
+      "tags": [
+        "ALL",
+        "Карточка",
+        "Подача",
+        "-"
+      ],
+      "related_requirements": [
+        "ALL-071",
+        "ALL-072"
+      ],
+      "revision": 1,
+      "currency_status": "baseline",
+      "retest": true,
+      "history": [
+        "0.9.0 / 29.12.2026 / Editor"
+      ]
+    },
+    {
+      "id": "ALL-071",
+      "platform": "ALL",
+      "platform_name": "Общие",
+      "category": "Карточка",
+      "subcategory": "Всегда",
+      "stage": "Подача",
+      "title": "Контакты",
+      "description": "Указать рабочий адрес поддержки и политику. Доступна содержательная страница.",
+      "requirement_type": "Критерий проекта",
+      "mandatory": true,
+      "priority": "P1",
+      "applicability": {
+        "feature": "-"
+      },
+      "implementation": "Указать рабочий адрес поддержки и политику",
+      "manual_test": "Открыть ссылки без авторизации",
+      "automated_test": "Проверить размеры, MIME и перечень локалей, смысл подтвердить вручную. Контроль — Доступна содержательная страница.",
+      "expected_result": "Доступна содержательная страница",
+      "reason": "Предотвратить риск «возврат материалов на доработку».",
+      "failure_consequences": "Возврат материалов на доработку",
+      "source_ids": [
+        "Editor"
+      ],
+      "section": "Инженерный регламент и сценарные оценки. См. 00_Research/Research_Methodology.md",
+      "confidence": "E",
+      "effective_from": null,
+      "effective_until": null,
+      "last_verified": "2026-12-29",
+      "next_review": "2027-01-12",
+      "sdk_version": null,
+      "region": [
+        "по целевому рынку"
+      ],
+      "tags": [
+        "ALL",
+        "Карточка",
+        "Подача",
+        "-"
+      ],
+      "related_requirements": [
+        "ALL-070",
+        "ALL-072"
+      ],
+      "revision": 1,
+      "currency_status": "baseline",
+      "retest": true,
+      "history": [
+        "0.9.0 / 29.12.2026 / Editor"
+      ]
+    },
+    {
+      "id": "ALL-072",
+      "platform": "ALL",
+      "platform_name": "Общие",
+      "category": "Карточка",
+      "subcategory": "Всегда",
+      "stage": "Подача",
+      "title": "Локализации",
+      "description": "Отделить переводы карточки и игры по версиям. Нет обещаний отсутствующих переводов.",
+      "requirement_type": "Критерий проекта",
+      "mandatory": true,
+      "priority": "P1",
+      "applicability": {
+        "feature": "-"
+      },
+      "implementation": "Отделить переводы карточки и игры по версиям",
+      "manual_test": "Сопоставить каждую заявленную локаль и меню",
+      "automated_test": "Проверить размеры, MIME и перечень локалей, смысл подтвердить вручную. Контроль — Нет обещаний отсутствующих переводов.",
+      "expected_result": "Нет обещаний отсутствующих переводов",
+      "reason": "Предотвратить риск «возврат материалов на доработку».",
+      "failure_consequences": "Возврат материалов на доработку",
+      "source_ids": [
+        "Editor"
+      ],
+      "section": "Инженерный регламент и сценарные оценки. См. 00_Research/Research_Methodology.md",
+      "confidence": "E",
+      "effective_from": null,
+      "effective_until": null,
+      "last_verified": "2026-12-29",
+      "next_review": "2027-01-12",
+      "sdk_version": null,
+      "region": [
+        "по целевому рынку"
+      ],
+      "tags": [
+        "ALL",
+        "Карточка",
+        "Подача",
+        "-"
+      ],
+      "related_requirements": [
+        "ALL-070",
+        "ALL-071"
+      ],
+      "revision": 1,
+      "currency_status": "baseline",
+      "retest": true,
+      "history": [
+        "0.9.0 / 29.12.2026 / Editor"
+      ]
+    },
+    {
+      "id": "ALL-073",
+      "platform": "ALL",
+      "platform_name": "Общие",
+      "category": "Модерация",
+      "subcategory": "Всегда",
+      "stage": "Подача",
+      "title": "Версия кандидата",
+      "description": "Зафиксировать хэш, версию и окружение. Проверен именно подаваемый вариант.",
+      "requirement_type": "Критерий проекта",
+      "mandatory": true,
+      "priority": "P0",
+      "applicability": {
+        "feature": "-"
+      },
+      "implementation": "Зафиксировать хэш, версию и окружение",
+      "manual_test": "Сопоставить тестовый отчёт с загружаемым файлом",
+      "automated_test": "Автоматически сверить ID версии и наличие протокола, содержание проверить вручную. Контроль — Проверен именно подаваемый вариант.",
+      "expected_result": "Проверен именно подаваемый вариант",
+      "reason": "Предотвратить риск «отказ или возврат заявки».",
+      "failure_consequences": "Отказ или возврат заявки",
+      "source_ids": [
+        "Editor"
+      ],
+      "section": "Инженерный регламент и сценарные оценки. См. 00_Research/Research_Methodology.md",
+      "confidence": "E",
+      "effective_from": null,
+      "effective_until": null,
+      "last_verified": "2026-12-29",
+      "next_review": "2027-01-12",
+      "sdk_version": null,
+      "region": [
+        "по целевому рынку"
+      ],
+      "tags": [
+        "ALL",
+        "Модерация",
+        "Подача",
+        "-"
+      ],
+      "related_requirements": [
+        "ALL-075"
+      ],
+      "revision": 1,
+      "currency_status": "baseline",
+      "retest": true,
+      "history": [
+        "0.9.0 / 29.12.2026 / Editor"
+      ]
+    },
+    {
+      "id": "ALL-074",
+      "platform": "ALL",
+      "platform_name": "Общие",
+      "category": "Модерация",
+      "subcategory": "Вход",
+      "stage": "Подача",
+      "title": "Доступ проверяющего",
+      "description": "Создать изолированную демонстрационную учётную запись. Нет недоступного кода подтверждения или геоблокировки.",
+      "requirement_type": "Критерий проекта",
+      "mandatory": true,
+      "priority": "P0",
+      "applicability": {
+        "feature": "auth"
+      },
+      "implementation": "Создать изолированную демонстрационную учётную запись",
+      "manual_test": "Пройти вход по инструкции вне сети разработчика",
+      "automated_test": "Автоматически сверить ID версии и наличие протокола, содержание проверить вручную. Контроль — Нет недоступного кода подтверждения или геоблокировки.",
+      "expected_result": "Нет недоступного кода подтверждения или геоблокировки",
+      "reason": "Предотвратить риск «отказ или возврат заявки».",
+      "failure_consequences": "Отказ или возврат заявки",
+      "source_ids": [
+        "Ad0",
+        "Editor"
+      ],
+      "section": "App Review - Distribute - Apple Developer",
+      "confidence": "E",
+      "effective_from": null,
+      "effective_until": null,
+      "last_verified": "2026-12-29",
+      "next_review": "2027-01-12",
+      "sdk_version": null,
+      "region": [
+        "по целевому рынку"
+      ],
+      "tags": [
+        "ALL",
+        "Модерация",
+        "Подача",
+        "auth"
+      ],
+      "related_requirements": [],
+      "revision": 1,
+      "currency_status": "baseline",
+      "retest": true,
+      "history": [
+        "0.9.0 / 29.12.2026 / Ad0"
+      ]
+    },
+    {
+      "id": "ALL-075",
+      "platform": "ALL",
+      "platform_name": "Общие",
+      "category": "Модерация",
+      "subcategory": "Всегда",
+      "stage": "Подача",
+      "title": "Актуальность условий",
+      "description": "Записать редакцию правил и сравнить с кабинетом. Условия проверены непосредственно перед подачей.",
+      "requirement_type": "Уточнить",
+      "mandatory": true,
+      "priority": "P0",
+      "applicability": {
+        "feature": "-"
+      },
+      "implementation": "Записать редакцию правил и сравнить с кабинетом",
+      "manual_test": "Сверить все обязательные поля и замечания актуальной версии",
+      "automated_test": "Автоматически сверить ID версии и наличие протокола, содержание проверить вручную. Контроль — Условия проверены непосредственно перед подачей.",
+      "expected_result": "Условия проверены непосредственно перед подачей",
+      "reason": "Предотвратить риск «отказ или возврат заявки».",
+      "failure_consequences": "Отказ или возврат заявки",
+      "source_ids": [
+        "Editor"
+      ],
+      "section": "Инженерный регламент и сценарные оценки. См. 00_Research/Research_Methodology.md",
+      "confidence": "F",
+      "effective_from": null,
+      "effective_until": null,
+      "last_verified": "2026-12-29",
+      "next_review": "2026-12-30",
+      "sdk_version": null,
+      "region": [
+        "по целевому рынку"
+      ],
+      "tags": [
+        "ALL",
+        "Модерация",
+        "Подача",
+        "-"
+      ],
+      "related_requirements": [
+        "ALL-073"
+      ],
+      "revision": 1,
+      "currency_status": "verify",
+      "retest": true,
+      "history": [
+        "0.9.0 / 29.12.2026 / Editor"
+      ]
+    },
+    {
+      "id": "ALL-076",
+      "platform": "ALL",
+      "platform_name": "Общие",
+      "category": "Выпуск",
+      "subcategory": "Всегда",
+      "stage": "Выпуск",
+      "title": "Управление выпуском",
+      "description": "Выбрать окно публикации либо автоматическое размещение. Сценарий выпуска соответствует принятому решению.",
+      "requirement_type": "Критерий проекта",
+      "mandatory": true,
+      "priority": "P0",
+      "applicability": {
+        "feature": "-"
+      },
+      "implementation": "Выбрать окно публикации либо автоматическое размещение",
+      "manual_test": "Проверить переключатель и владельца релиза перед подачей",
+      "automated_test": "Автоматически сверить ID версии и наличие протокола, содержание проверить вручную. Контроль — Сценарий выпуска соответствует принятому решению.",
+      "expected_result": "Сценарий выпуска соответствует принятому решению",
+      "reason": "Предотвратить риск «неконтролируемый запуск».",
+      "failure_consequences": "Неконтролируемый запуск",
+      "source_ids": [
+        "Editor"
+      ],
+      "section": "Инженерный регламент и сценарные оценки. См. 00_Research/Research_Methodology.md",
+      "confidence": "E",
+      "effective_from": null,
+      "effective_until": null,
+      "last_verified": "2026-12-29",
+      "next_review": "2027-01-12",
+      "sdk_version": null,
+      "region": [
+        "по целевому рынку"
+      ],
+      "tags": [
+        "ALL",
+        "Выпуск",
+        "Выпуск",
+        "-"
+      ],
+      "related_requirements": [
+        "ALL-077"
+      ],
+      "revision": 1,
+      "currency_status": "baseline",
+      "retest": true,
+      "history": [
+        "0.9.0 / 29.12.2026 / Editor"
+      ]
+    },
+    {
+      "id": "ALL-077",
+      "platform": "ALL",
+      "platform_name": "Общие",
+      "category": "Выпуск",
+      "subcategory": "Всегда",
+      "stage": "Выпуск",
+      "title": "Аварийное отключение",
+      "description": "Запланировать исправляющую сборку и допустимое отключение сбойной функции. Остаётся рабочий игровой цикл без потери данных.",
+      "requirement_type": "Критерий проекта",
+      "mandatory": true,
+      "priority": "P1",
+      "applicability": {
+        "feature": "-"
+      },
+      "implementation": "Запланировать исправляющую сборку и допустимое отключение сбойной функции",
+      "manual_test": "На стенде выключить проблемный формат",
+      "automated_test": "Автоматически сверить ID версии и наличие протокола, содержание проверить вручную. Контроль — Остаётся рабочий игровой цикл без потери данных.",
+      "expected_result": "Остаётся рабочий игровой цикл без потери данных",
+      "reason": "Предотвратить риск «неконтролируемый запуск».",
+      "failure_consequences": "Неконтролируемый запуск",
+      "source_ids": [
+        "Editor"
+      ],
+      "section": "Инженерный регламент и сценарные оценки. См. 00_Research/Research_Methodology.md",
+      "confidence": "E",
+      "effective_from": null,
+      "effective_until": null,
+      "last_verified": "2026-12-29",
+      "next_review": "2027-01-12",
+      "sdk_version": null,
+      "region": [
+        "по целевому рынку"
+      ],
+      "tags": [
+        "ALL",
+        "Выпуск",
+        "Выпуск",
+        "-"
+      ],
+      "related_requirements": [
+        "ALL-076"
+      ],
+      "revision": 1,
+      "currency_status": "baseline",
+      "retest": true,
+      "history": [
+        "0.9.0 / 29.12.2026 / Editor"
+      ]
+    },
+    {
+      "id": "ALL-078",
+      "platform": "ALL",
+      "platform_name": "Общие",
+      "category": "После",
+      "subcategory": "Всегда",
+      "stage": "После",
+      "title": "Наблюдение",
+      "description": "Настроить отчёты об ошибках запуска и успешной игре. Выбросы видны ответственному.",
+      "requirement_type": "Критерий проекта",
+      "mandatory": true,
+      "priority": "P1",
+      "applicability": {
+        "feature": "-"
+      },
+      "implementation": "Настроить отчёты об ошибках запуска и успешной игре",
+      "manual_test": "Сравнить новую версию с предыдущей по платформе",
+      "automated_test": "Проверять исключения и аномалии плановым отчётом. Контроль — Выбросы видны ответственному.",
+      "expected_result": "Выбросы видны ответственному",
+      "reason": "Предотвратить риск «позднее обнаружение инцидента».",
+      "failure_consequences": "Позднее обнаружение инцидента",
+      "source_ids": [
+        "Editor"
+      ],
+      "section": "Инженерный регламент и сценарные оценки. См. 00_Research/Research_Methodology.md",
+      "confidence": "E",
+      "effective_from": null,
+      "effective_until": null,
+      "last_verified": "2026-12-29",
+      "next_review": "2027-01-12",
+      "sdk_version": null,
+      "region": [
+        "по целевому рынку"
+      ],
+      "tags": [
+        "ALL",
+        "После",
+        "После",
+        "-"
+      ],
+      "related_requirements": [],
+      "revision": 1,
+      "currency_status": "baseline",
+      "retest": true,
+      "history": [
+        "0.9.0 / 29.12.2026 / Editor"
+      ]
+    },
+    {
+      "id": "ALL-079",
+      "platform": "ALL",
+      "platform_name": "Общие",
+      "category": "После",
+      "subcategory": "Есть монетизация",
+      "stage": "После",
+      "title": "Сверка выручки",
+      "description": "Сопоставлять отчёт, возвраты и журнал выдач. Необъяснённых расхождений нет.",
+      "requirement_type": "Критерий проекта",
+      "mandatory": true,
+      "priority": "P1",
+      "applicability": {
+        "feature": "money"
+      },
+      "implementation": "Сопоставлять отчёт, возвраты и журнал выдач",
+      "manual_test": "Сравнить платёжные ID за закрытый период",
+      "automated_test": "Проверять исключения и аномалии плановым отчётом. Контроль — Необъяснённых расхождений нет.",
+      "expected_result": "Необъяснённых расхождений нет",
+      "reason": "Предотвратить риск «позднее обнаружение инцидента».",
+      "failure_consequences": "Позднее обнаружение инцидента",
+      "source_ids": [
+        "Editor"
+      ],
+      "section": "Инженерный регламент и сценарные оценки. См. 00_Research/Research_Methodology.md",
+      "confidence": "E",
+      "effective_from": null,
+      "effective_until": null,
+      "last_verified": "2026-12-29",
+      "next_review": "2027-01-12",
+      "sdk_version": null,
+      "region": [
+        "по целевому рынку"
+      ],
+      "tags": [
+        "ALL",
+        "После",
+        "После",
+        "money"
+      ],
+      "related_requirements": [],
+      "revision": 1,
+      "currency_status": "baseline",
+      "retest": true,
+      "history": [
+        "0.9.0 / 29.12.2026 / Editor"
+      ]
+    },
+    {
+      "id": "ALL-080",
+      "platform": "ALL",
+      "platform_name": "Общие",
+      "category": "Обновление",
+      "subcategory": "Всегда",
+      "stage": "Обновление",
+      "title": "Совместимость прогресса",
+      "description": "Хранить версию схемы и функцию миграции. Сохранены уровни и права.",
+      "requirement_type": "Критерий проекта",
+      "mandatory": true,
+      "priority": "P0",
+      "applicability": {
+        "feature": "-"
+      },
+      "implementation": "Хранить версию схемы и функцию миграции",
+      "manual_test": "Обновиться с предыдущей версии с прогрессом",
+      "automated_test": "Обновить предыдущую версию в стенде, сравнить снимки прав и прогресса. Контроль — Сохранены уровни и права.",
+      "expected_result": "Сохранены уровни и права",
+      "reason": "Предотвратить риск «регрессия опубликованной версии».",
+      "failure_consequences": "Регрессия опубликованной версии",
+      "source_ids": [
+        "Editor"
+      ],
+      "section": "Инженерный регламент и сценарные оценки. См. 00_Research/Research_Methodology.md",
+      "confidence": "E",
+      "effective_from": null,
+      "effective_until": null,
+      "last_verified": "2026-12-29",
+      "next_review": "2027-01-12",
+      "sdk_version": null,
+      "region": [
+        "по целевому рынку"
+      ],
+      "tags": [
+        "ALL",
+        "Обновление",
+        "Обновление",
+        "-"
+      ],
+      "related_requirements": [
+        "ALL-081",
+        "ALL-082"
+      ],
+      "revision": 1,
+      "currency_status": "baseline",
+      "retest": true,
+      "history": [
+        "0.9.0 / 29.12.2026 / Editor"
+      ]
+    },
+    {
+      "id": "ALL-081",
+      "platform": "ALL",
+      "platform_name": "Общие",
+      "category": "Обновление",
+      "subcategory": "Всегда",
+      "stage": "Обновление",
+      "title": "Новая зависимость",
+      "description": "Сравнить разрешения и категории данных по версиям. Все изменения отражены в заявке.",
+      "requirement_type": "Критерий проекта",
+      "mandatory": true,
+      "priority": "P1",
+      "applicability": {
+        "feature": "-"
+      },
+      "implementation": "Сравнить разрешения и категории данных по версиям",
+      "manual_test": "Обновить SDK в стенде и сверить декларации с трафиком",
+      "automated_test": "Обновить предыдущую версию в стенде, сравнить снимки прав и прогресса. Контроль — Все изменения отражены в заявке.",
+      "expected_result": "Все изменения отражены в заявке",
+      "reason": "Предотвратить риск «регрессия опубликованной версии».",
+      "failure_consequences": "Регрессия опубликованной версии",
+      "source_ids": [
+        "Editor"
+      ],
+      "section": "Инженерный регламент и сценарные оценки. См. 00_Research/Research_Methodology.md",
+      "confidence": "E",
+      "effective_from": null,
+      "effective_until": null,
+      "last_verified": "2026-12-29",
+      "next_review": "2027-01-12",
+      "sdk_version": null,
+      "region": [
+        "по целевому рынку"
+      ],
+      "tags": [
+        "ALL",
+        "Обновление",
+        "Обновление",
+        "-"
+      ],
+      "related_requirements": [
+        "ALL-080",
+        "ALL-082"
+      ],
+      "revision": 1,
+      "currency_status": "baseline",
+      "retest": true,
+      "history": [
+        "0.9.0 / 29.12.2026 / Editor"
+      ]
+    },
+    {
+      "id": "ALL-082",
+      "platform": "ALL",
+      "platform_name": "Общие",
+      "category": "Обновление",
+      "subcategory": "Всегда",
+      "stage": "Обновление",
+      "title": "Повторная подача",
+      "description": "Связать каждый пункт отказа с исправлением. Есть отдельное доказательство для каждого замечания.",
+      "requirement_type": "Критерий проекта",
+      "mandatory": true,
+      "priority": "P1",
+      "applicability": {
+        "feature": "-"
+      },
+      "implementation": "Связать каждый пункт отказа с исправлением",
+      "manual_test": "Повторить исходные шаги на целевом клиенте",
+      "automated_test": "Обновить предыдущую версию в стенде, сравнить снимки прав и прогресса. Контроль — Есть отдельное доказательство для каждого замечания.",
+      "expected_result": "Есть отдельное доказательство для каждого замечания",
+      "reason": "Предотвратить риск «регрессия опубликованной версии».",
+      "failure_consequences": "Регрессия опубликованной версии",
+      "source_ids": [
+        "Editor"
+      ],
+      "section": "Инженерный регламент и сценарные оценки. См. 00_Research/Research_Methodology.md",
+      "confidence": "E",
+      "effective_from": null,
+      "effective_until": null,
+      "last_verified": "2026-12-29",
+      "next_review": "2027-01-12",
+      "sdk_version": null,
+      "region": [
+        "по целевому рынку"
+      ],
+      "tags": [
+        "ALL",
+        "Обновление",
+        "Обновление",
+        "-"
+      ],
+      "related_requirements": [
+        "ALL-080",
+        "ALL-081"
+      ],
+      "revision": 1,
+      "currency_status": "baseline",
+      "retest": true,
+      "history": [
+        "0.9.0 / 29.12.2026 / Editor"
+      ]
+    },
+    {
+      "id": "WB-001",
+      "platform": "WB",
+      "platform_name": "Сайт и PWA",
+      "category": "Сборка",
+      "subcategory": "Всегда",
+      "stage": "Подача",
+      "title": "Независимый запуск",
+      "description": "Убрать ожидание SDK игровых порталов. Без родительского окна есть игровой цикл.",
+      "requirement_type": "Критерий проекта",
+      "mandatory": true,
+      "priority": "P1",
+      "applicability": {
+        "feature": "-"
+      },
+      "implementation": "Убрать ожидание SDK игровых порталов",
+      "manual_test": "Открыть страницу напрямую и из установленной PWA",
+      "automated_test": "Проверить метаданные пакета и журнал первого старта в целевом окружении. Контроль — Без родительского окна есть игровой цикл.",
+      "expected_result": "Без родительского окна есть игровой цикл",
+      "reason": "Предотвратить риск «блокировка загрузки или запуска».",
+      "failure_consequences": "Блокировка загрузки или запуска",
+      "source_ids": [
+        "Editor"
+      ],
+      "section": "Инженерный регламент и сценарные оценки. См. 00_Research/Research_Methodology.md",
+      "confidence": "E",
+      "effective_from": null,
+      "effective_until": null,
+      "last_verified": "2026-12-29",
+      "next_review": "2027-01-12",
+      "sdk_version": null,
+      "region": [
+        "по целевому рынку"
+      ],
+      "tags": [
+        "WB",
+        "Сборка",
+        "Подача",
+        "-"
+      ],
+      "related_requirements": [
+        "WB-002"
+      ],
+      "revision": 1,
+      "currency_status": "baseline",
+      "retest": true,
+      "history": [
+        "0.9.0 / 29.12.2026 / Editor"
+      ]
+    },
+    {
+      "id": "WB-002",
+      "platform": "WB",
+      "platform_name": "Сайт и PWA",
+      "category": "Сборка",
+      "subcategory": "Всегда",
+      "stage": "Подача",
+      "title": "Кэш",
+      "description": "Версионировать список ресурсов service worker. Смешанная версия не загружается.",
+      "requirement_type": "Критерий проекта",
+      "mandatory": true,
+      "priority": "P1",
+      "applicability": {
+        "feature": "-"
+      },
+      "implementation": "Версионировать список ресурсов service worker",
+      "manual_test": "Обновить при открытой старой вкладке",
+      "automated_test": "Проверить метаданные пакета и журнал первого старта в целевом окружении. Контроль — Смешанная версия не загружается.",
+      "expected_result": "Смешанная версия не загружается",
+      "reason": "Предотвратить риск «блокировка загрузки или запуска».",
+      "failure_consequences": "Блокировка загрузки или запуска",
+      "source_ids": [
+        "Editor"
+      ],
+      "section": "Инженерный регламент и сценарные оценки. См. 00_Research/Research_Methodology.md",
+      "confidence": "E",
+      "effective_from": null,
+      "effective_until": null,
+      "last_verified": "2026-12-29",
+      "next_review": "2027-01-12",
+      "sdk_version": null,
+      "region": [
+        "по целевому рынку"
+      ],
+      "tags": [
+        "WB",
+        "Сборка",
+        "Подача",
+        "-"
+      ],
+      "related_requirements": [
+        "WB-001"
+      ],
+      "revision": 1,
+      "currency_status": "baseline",
+      "retest": true,
+      "history": [
+        "0.9.0 / 29.12.2026 / Editor"
+      ]
+    },
+    {
+      "id": "WB-003",
+      "platform": "WB",
+      "platform_name": "Сайт и PWA",
+      "category": "Реклама",
+      "subcategory": "Реклама",
+      "stage": "Подача",
+      "title": "Площадка",
+      "description": "Добавить ресурс и пройти модерацию. Блок относится к одобренному сайту.",
+      "requirement_type": "Требование",
+      "mandatory": true,
+      "priority": "P0",
+      "applicability": {
+        "feature": "ads"
+      },
+      "implementation": "Добавить ресурс и пройти модерацию",
+      "manual_test": "Сопоставить домен и ID площадки",
+      "automated_test": "Подменить тестовый адаптер, записать callbacks, баланс, звук и причину паузы. Реальный инвентарь исключить. Контроль — Блок относится к одобренному сайту.",
+      "expected_result": "Блок относится к одобренному сайту",
+      "reason": "Предотвратить риск «претензия сети или потеря доверия игрока».",
+      "failure_consequences": "Претензия сети или потеря доверия игрока",
+      "source_ids": [
+        "Rk1"
+      ],
+      "section": "Регистрация в Рекламной сети и добавление ресурса | Справка РСЯ",
+      "confidence": "A",
+      "effective_from": null,
+      "effective_until": null,
+      "last_verified": "2026-12-29",
+      "next_review": "2027-01-12",
+      "sdk_version": null,
+      "region": [
+        "по целевому рынку"
+      ],
+      "tags": [
+        "WB",
+        "Реклама",
+        "Подача",
+        "ads"
+      ],
+      "related_requirements": [
+        "WB-004"
+      ],
+      "revision": 1,
+      "currency_status": "baseline",
+      "retest": true,
+      "history": [
+        "0.9.0 / 29.12.2026 / Rk1"
+      ]
+    },
+    {
+      "id": "WB-004",
+      "platform": "WB",
+      "platform_name": "Сайт и PWA",
+      "category": "Реклама",
+      "subcategory": "Реклама",
+      "stage": "Подача",
+      "title": "Стимулирование",
+      "description": "Не вознаграждать за клики или выводимые ценности. Нет стимулов для накрутки.",
+      "requirement_type": "Требование",
+      "mandatory": true,
+      "priority": "P0",
+      "applicability": {
+        "feature": "ads"
+      },
+      "implementation": "Не вознаграждать за клики или выводимые ценности",
+      "manual_test": "Проверить описание всех бонусов",
+      "automated_test": "Подменить тестовый адаптер, записать callbacks, баланс, звук и причину паузы. Реальный инвентарь исключить. Контроль — Нет стимулов для накрутки.",
+      "expected_result": "Нет стимулов для накрутки",
+      "reason": "Предотвратить риск «претензия сети или потеря доверия игрока».",
+      "failure_consequences": "Претензия сети или потеря доверия игрока",
+      "source_ids": [
+        "Bz0"
+      ],
+      "section": "Правила участия в Рекламной сети Яндекса",
+      "confidence": "A",
+      "effective_from": null,
+      "effective_until": null,
+      "last_verified": "2026-12-29",
+      "next_review": "2027-01-12",
+      "sdk_version": null,
+      "region": [
+        "по целевому рынку"
+      ],
+      "tags": [
+        "WB",
+        "Реклама",
+        "Подача",
+        "ads"
+      ],
+      "related_requirements": [
+        "WB-003"
+      ],
+      "revision": 1,
+      "currency_status": "baseline",
+      "retest": true,
+      "history": [
+        "0.9.0 / 29.12.2026 / Bz0"
+      ]
+    },
+    {
+      "id": "WB-005",
+      "platform": "WB",
+      "platform_name": "Сайт и PWA",
+      "category": "Магазин",
+      "subcategory": "Покупки",
+      "stage": "Подача",
+      "title": "Прямые продажи",
+      "description": "Проверить договор с эквайером и фискальный маршрут. Установлены ответственность и порядок возврата.",
+      "requirement_type": "Уточнить",
+      "mandatory": true,
+      "priority": "P0",
+      "applicability": {
+        "feature": "pay"
+      },
+      "implementation": "Проверить договор с эквайером и фискальный маршрут",
+      "manual_test": "Провести тест возврата в стенде",
+      "automated_test": "В стенде воспроизвести событие провайдера, сверить ledger и entitlement до и после. Контроль — Установлены ответственность и порядок возврата.",
+      "expected_result": "Установлены ответственность и порядок возврата",
+      "reason": "Предотвратить риск «ошибочная выдача или нарушение условий оплаты».",
+      "failure_consequences": "Ошибочная выдача или нарушение условий оплаты",
+      "source_ids": [
+        "Lf0"
+      ],
+      "section": "Самозанятые обязаны формировать чеки и передавать их покупателям | ФНС России | 53 Новгородская область",
+      "confidence": "F",
+      "effective_from": null,
+      "effective_until": null,
+      "last_verified": "2026-12-29",
+      "next_review": "2026-12-30",
+      "sdk_version": null,
+      "region": [
+        "RU"
+      ],
+      "tags": [
+        "WB",
+        "Магазин",
+        "Подача",
+        "pay"
+      ],
+      "related_requirements": [],
+      "revision": 1,
+      "currency_status": "verify",
+      "retest": true,
+      "history": [
+        "0.9.0 / 29.12.2026 / Lf0"
+      ]
+    }
+  ],
+  "sources": {
+    "Rk0": {
+      "id": "Rk0",
+      "title": "Управление сайтами | Справка РСЯ",
+      "url": "https://yandex.ru/support/partner/ru/web/adplatform.html",
+      "checked": "2026-12-29",
+      "published": null,
+      "updated": null,
+      "level": "A",
+      "review": "Фрагмент выдачи",
+      "scope": "yandex.ru"
+    },
+    "Rk1": {
+      "id": "Rk1",
+      "title": "Регистрация в Рекламной сети и добавление ресурса | Справка РСЯ",
+      "url": "https://yandex.ru/support/partner/ru/joining/application-form.html",
+      "checked": "2026-12-29",
+      "published": null,
+      "updated": null,
+      "level": "A",
+      "review": "Страница или раздел",
+      "scope": "yandex.ru"
+    },
+    "Rc21": {
+      "id": "Rc21",
+      "title": "Код рекламного блока РСЯ: как разместить его на сайте",
+      "url": "https://yandex.ru/support/partner/ru/quick-start.html",
+      "checked": "2026-12-29",
+      "published": null,
+      "updated": null,
+      "level": "A",
+      "review": "Фрагмент выдачи",
+      "scope": "yandex.ru"
+    },
+    "Bz0": {
+      "id": "Bz0",
+      "title": "Правила участия в Рекламной сети Яндекса",
+      "url": "https://yandex.ru/legal/partner/ru/",
+      "checked": "2026-12-29",
+      "published": null,
+      "updated": null,
+      "level": "A",
+      "review": "Страница или раздел",
+      "scope": "yandex.ru"
+    },
+    "Rg0": {
+      "id": "Rg0",
+      "title": "Документы и выплаты | Правила участия, документы и выплаты | Реклама в мобильных приложениях",
+      "url": "https://ads.yandex.com/helpcenter/ru/payments/payments",
+      "checked": "2026-12-29",
+      "published": null,
+      "updated": null,
+      "level": "A",
+      "review": "Страница или раздел",
+      "scope": "ads.yandex.com"
+    },
+    "Lf0": {
+      "id": "Lf0",
+      "title": "Самозанятые обязаны формировать чеки и передавать их покупателям | ФНС России | 53 Новгородская область",
+      "url": "https://www.nalog.gov.ru/rn53/news/activities_fts/16643640/",
+      "checked": "2026-12-29",
+      "published": null,
+      "updated": null,
+      "level": "A",
+      "review": "Фрагмент выдачи",
+      "scope": "www.nalog.gov.ru"
+    },
+    "Editor": {
+      "id": "Editor",
+      "title": "Инженерный регламент и сценарные оценки. См. 00_Research/Research_Methodology.md",
+      "url": null,
+      "level": "E",
+      "checked": "2026-12-29",
+      "review": "Внутренний критерий",
+      "scope": "Проект"
+    },
+    "W0": {
+      "id": "W0",
+      "title": "Модерация | Руководство разработчика",
+      "url": "https://yandex.ru/dev/games/doc/ru/concepts/moderation",
+      "checked": "2026-12-29",
+      "published": null,
+      "updated": null,
+      "level": "A",
+      "review": "Страница или раздел",
+      "scope": "yandex.ru"
+    },
+    "Le0": {
+      "id": "Le0",
+      "title": "Статья 6. Осуществление классификации информационной продукции \\ КонсультантПлюс",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_108808/6fca9c26908d9ea57af1348f34c9630d15533d16/",
+      "checked": "2026-12-29",
+      "published": null,
+      "updated": null,
+      "level": "Текст закона",
+      "review": "Фрагмент выдачи",
+      "scope": "www.consultant.ru"
+    },
+    "L1": {
+      "id": "L1",
+      "title": "Статья 5. Принципы обработки персональных данных \\ КонсультантПлюс",
+      "url": "https://www.consultant.ru/document/Cons_doc_LAW_61801/96fbc469f91f57235cc842a85e0516a99f23dc85/",
+      "checked": "2026-12-29",
+      "published": null,
+      "updated": null,
+      "level": "Текст закона",
+      "review": "Фрагмент выдачи",
+      "scope": "www.consultant.ru"
+    },
+    "L0": {
+      "id": "L0",
+      "title": "Статья 18. Обязанности оператора при сборе персональных данных \\ КонсультантПлюс",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_61801/cbf4e15b7c330f9372e876cdf2bc928bad7950ef/",
+      "checked": "2026-12-29",
+      "published": null,
+      "updated": null,
+      "level": "Текст закона",
+      "review": "Фрагмент выдачи",
+      "scope": "www.consultant.ru"
+    },
+    "Lr0": {
+      "id": "Lr0",
+      "title": "Статья 22. Уведомление об обработке персональных данных \\ КонсультантПлюс",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_61801/d996966e22e1320c9de1ab82d9f6be12c3d9d765/",
+      "checked": "2026-12-29",
+      "published": null,
+      "updated": null,
+      "level": "Текст закона",
+      "review": "Фрагмент выдачи",
+      "scope": "www.consultant.ru"
+    },
+    "Ls0": {
+      "id": "Ls0",
+      "title": "Статья 12. Трансграничная передача персональных данных \\ КонсультантПлюс",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_61801/e4ebbe1780de623c7cf32a59ca82a7bb523a25dd/",
+      "checked": "2026-12-29",
+      "published": null,
+      "updated": null,
+      "level": "Текст закона",
+      "review": "Фрагмент выдачи",
+      "scope": "www.consultant.ru"
+    },
+    "Lt0": {
+      "id": "Lt0",
+      "title": "Статья 9. Согласие субъекта персональных данных на обработку его персональных данных \\ КонсультантПлюс",
+      "url": "https://www.consultant.ru/document/Cons_doc_LAW_61801/6c94959bc017ac80140621762d2ac59f6006b08c/",
+      "checked": "2026-12-29",
+      "published": null,
+      "updated": null,
+      "level": "Текст закона",
+      "review": "Фрагмент выдачи",
+      "scope": "www.consultant.ru"
+    },
+    "La1": {
+      "id": "La1",
+      "title": "Статья 18.1. Реклама и социальная реклама в информационно-телекоммуникационной сети \"Интернет\" \\ КонсультантПлюс",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_58968/2c4537e4796f6ff8b2736ed1b0d4fef08e14458e/?ysclid=mxrewytln3168542679",
+      "checked": "2026-12-29",
+      "published": null,
+      "updated": null,
+      "level": "Текст закона",
+      "review": "Фрагмент выдачи",
+      "scope": "www.consultant.ru"
+    },
+    "La0": {
+      "id": "La0",
+      "title": "Статья 18.2. Обязательные отчисления за распространение рекламы в информационно-телекоммуникационной сети \"Интернет\" \\ КонсультантПлюс",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_58968/f5499f6a99f4f1011e473eae3412f6c7f0262387/?ysclid=mtx1dw5ahq202038853",
+      "checked": "2026-12-29",
+      "published": null,
+      "updated": null,
+      "level": "Текст закона",
+      "review": "Фрагмент выдачи",
+      "scope": "www.consultant.ru"
+    },
+    "Lc0": {
+      "id": "Lc0",
+      "title": "FTC Warns Four Companies About Compliance with Children’s Privacy Law | Federal Trade Commission",
+      "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-warns-four-companies-about-compliance-childrens-privacy-law",
+      "checked": "2026-12-29",
+      "published": null,
+      "updated": null,
+      "level": "A",
+      "review": "Фрагмент выдачи",
+      "scope": "www.ftc.gov"
+    },
+    "Ld0": {
+      "id": "Ld0",
+      "title": "Regulation - 2016/679 - EN - gdpr - EUR-Lex",
+      "url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng/",
+      "checked": "2026-12-29",
+      "published": null,
+      "updated": null,
+      "level": "A",
+      "review": "Фрагмент выдачи",
+      "scope": "eur-lex.europa.eu"
+    },
+    "A0": {
+      "id": "A0",
+      "title": "App Review Guidelines - Apple Developer",
+      "url": "https://developer.apple.com/app-store/review/guidelines/",
+      "checked": "2026-12-29",
+      "published": null,
+      "updated": null,
+      "level": "A",
+      "review": "Страница или раздел",
+      "scope": "developer.apple.com"
+    },
+    "Zo0": {
+      "id": "Zo0",
+      "title": "Emulation | Playwright",
+      "url": "https://playwright.dev/docs/emulation",
+      "checked": "2026-12-29",
+      "published": null,
+      "updated": null,
+      "level": "A",
+      "review": "Фрагмент выдачи",
+      "scope": "playwright.dev"
+    },
+    "Ya0": {
+      "id": "Ya0",
+      "title": "Реклама | Руководство разработчика",
+      "url": "https://yandex.ru/dev/games/doc/ru/sdk/sdk-adv",
+      "checked": "2026-12-29",
+      "published": null,
+      "updated": null,
+      "level": "A",
+      "review": "Страница или раздел",
+      "scope": "yandex.ru"
+    },
+    "Iz0": {
+      "id": "Iz0",
+      "title": "Fight fraud and abuse  |  Play Billing  |  Android Developers",
+      "url": "https://developer.android.com/google/play/billing/security?authuser=101",
+      "checked": "2026-12-29",
+      "published": null,
+      "updated": null,
+      "level": "A",
+      "review": "Фрагмент выдачи",
+      "scope": "developer.android.com"
+    },
+    "Ad0": {
+      "id": "Ad0",
+      "title": "App Review - Distribute - Apple Developer",
+      "url": "https://developer.apple.com/app-store/review/",
+      "checked": "2026-12-29",
+      "published": null,
+      "updated": null,
+      "level": "A",
+      "review": "Фрагмент выдачи",
+      "scope": "developer.apple.com"
+    }
+  }
+}
