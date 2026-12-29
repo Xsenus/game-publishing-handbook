@@ -1,0 +1,21 @@
+# Личные результаты и локальные данные
+.env
+.env.*
+*.pem
+*.pfx
+*.key
+*.p12
+*.keystore
+*.jks
+*.log
+~$*
+.DS_Store
+Thumbs.db
+*.inspect.ndjson
+__pycache__/
+.local/
+private/
+Projects*.json
+Checklist*.csv
+*.zip
+*.bundle

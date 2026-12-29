@@ -1,6 +1,30 @@
 # Издание и монетизация игр
 
-Версия 0.9.0 · Срез открытых материалов на 29.12.2026 · РФ и международный выпуск
+Рабочий справочник для подготовки браузерных и мобильных игр к модерации. Основная аудитория — разработчики из России, которые выпускают игры в РФ и за рубежом.
+
+**База 0.9.0 · Проверка 29 декабря 2026 года · 12 основных каналов · 239 проверок**
+
+> [!IMPORTANT]
+> Перед подачей пройдите [дополнительные проверки двух аудитов](00_Research/Preflight_Addendum.md). Они пока не встроены в расчёт READY. Для обновления отдельно проверьте миграцию сохранений и покупок. При повторной публикации сверяйте требования с текущим договором и кабинетом.
+
+## Быстрый доступ
+
+| Задача | Материалы |
+|---|---|
+| Подготовить релиз | [Чек-лист на GitHub](06_Checklists/Master_Checklist.md) · [Excel](06_Checklists/Master_Checklist.xlsx) · [JSON](06_Checklists/Master_Checklist.json) |
+| Запустить интерактивный справочник | [Скачать HTML](https://raw.githubusercontent.com/Xsenus/game-publishing-handbook/main/13_Dashboard/index.html) и открыть локально, либо скачать проект через **Code → Download ZIP** |
+| Выбрать площадку | [Сравнение](01_Overview/Platforms_Overview.md) · [Доступность из РФ](01_Overview/Russia_Availability.md) · [Кабинеты разработчика](01_Overview/Developer_Consoles.md) |
+| Подключить монетизацию | [РСЯ](03_Monetization/Yandex_RSY_Guide.md) · [Реклама](03_Monetization/Advertising_Compatibility.xlsx) · [Платежи](03_Monetization/Payment_Compatibility.xlsx) |
+| Найти основания | [Реестр источников](00_Research/Sources_Register.json) · [Проверка и ограничения](00_Research/Audit_2026-12-29.md) · [Открытые вопросы](00_Research/Unverified_Information.md) |
+| Дополнить справочник | [Порядок изменений](CONTRIBUTING.md) · [Регламент актуализации](00_Research/Update_Protocol.md) |
+
+## По площадкам
+
+[Яндекс Игры](02_Platforms/Yandex_Games/) · [ОК](02_Platforms/OK_Games/) · [VK Игры](02_Platforms/VK_Games/) · [VK Mini Apps](02_Platforms/VK_Mini_Apps/) · [RuStore](02_Platforms/RuStore/) · [Google Play](02_Platforms/Google_Play/) · [App Store](02_Platforms/Apple_App_Store/)
+
+[Сайт и PWA](02_Platforms/Web/) · [Telegram](02_Platforms/Telegram/) · [MAX](02_Platforms/MAX/) · [CrazyGames](02_Platforms/CrazyGames/) · [Poki](02_Platforms/Poki/) · [Другие варианты](02_Platforms/Other_Platforms/)
+
+Для ссылки на конкретную редакцию откройте нужный файл на GitHub и нажмите **Y**. Скопируйте адрес с идентификатором коммита. Рядом укажите ID проверки, например `YG-013`. Для ссылки на обновляемую редакцию используйте ветку `main`.
 
 ## Начните с одной сборки
 
